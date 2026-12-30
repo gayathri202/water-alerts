@@ -1,0 +1,2755 @@
+[
+ {
+  "id": "adarsh-nagar",
+  "name": "Adarsh Nagar",
+  "aliases": [
+   "Adarshnagar"
+  ],
+  "seen": 10
+ },
+ {
+  "id": "addagutta",
+  "name": "Addagutta",
+  "aliases": [],
+  "seen": 4
+ },
+ {
+  "id": "adibatla",
+  "name": "Adibatla",
+  "aliases": [],
+  "seen": 4
+ },
+ {
+  "id": "adikmet",
+  "name": "Adikmet",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "aditya-nagar",
+  "name": "Aditya Nagar",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "ahmed-nagar",
+  "name": "Ahmed Nagar",
+  "aliases": [
+   "Ahmednagar"
+  ],
+  "seen": 2
+ },
+ {
+  "id": "ahmed-nagar-in-golconda-zone",
+  "name": "Ahmed Nagar in Golconda Zone",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "aiims-bibinagar",
+  "name": "AIIMS Bibinagar",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "alauddin-koti",
+  "name": "Alauddin Koti",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "aleru-bhuvanagiri",
+  "name": "Aleru (Bhuvanagiri)",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "aliabad",
+  "name": "Aliabad",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "alkapuri",
+  "name": "Alkapuri",
+  "aliases": [],
+  "seen": 3
+ },
+ {
+  "id": "alkapuri-colony",
+  "name": "Alkapuri Colony",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "allabanda",
+  "name": "Allabanda",
+  "aliases": [
+   "Allahbanda"
+  ],
+  "seen": 14
+ },
+ {
+  "id": "almasguda",
+  "name": "Almasguda",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "alwal",
+  "name": "Alwal",
+  "aliases": [],
+  "seen": 6
+ },
+ {
+  "id": "ameenpur",
+  "name": "Ameenpur",
+  "aliases": [
+   "Aminpur"
+  ],
+  "seen": 11
+ },
+ {
+  "id": "ameerpet",
+  "name": "Ameerpet",
+  "aliases": [],
+  "seen": 9
+ },
+ {
+  "id": "ameerpet-low-pressure-water-supply",
+  "name": "Ameerpet (low pressure water supply)",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "anand-nagar",
+  "name": "Anand Nagar",
+  "aliases": [
+   "Anandnagar"
+  ],
+  "seen": 5
+ },
+ {
+  "id": "anna-nagar",
+  "name": "Anna Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "aoc-railway-colony",
+  "name": "AOC Railway Colony",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "arci",
+  "name": "ARCI",
+  "aliases": [],
+  "seen": 3
+ },
+ {
+  "id": "arogya-nagar",
+  "name": "Arogya Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "ashayya-nagar",
+  "name": "Ashayya Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "ashok-colony",
+  "name": "Ashok Colony",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "ashok-nagar",
+  "name": "Ashok Nagar",
+  "aliases": [
+   "Ashoknagar"
+  ],
+  "seen": 11
+ },
+ {
+  "id": "asif-nagar",
+  "name": "Asif Nagar",
+  "aliases": [
+   "Asifnagar"
+  ],
+  "seen": 7
+ },
+ {
+  "id": "asmangadh",
+  "name": "Asmangadh",
+  "aliases": [],
+  "seen": 3
+ },
+ {
+  "id": "assembly",
+  "name": "Assembly",
+  "aliases": [],
+  "seen": 4
+ },
+ {
+  "id": "attapur",
+  "name": "Attapur",
+  "aliases": [],
+  "seen": 8
+ },
+ {
+  "id": "autonagar",
+  "name": "Autonagar",
+  "aliases": [
+   "Auto Nagar"
+  ],
+  "seen": 19
+ },
+ {
+  "id": "ayyappa-society",
+  "name": "Ayyappa Society",
+  "aliases": [],
+  "seen": 6
+ },
+ {
+  "id": "azam-nagar",
+  "name": "Azam Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "babanagar",
+  "name": "Babanagar",
+  "aliases": [],
+  "seen": 5
+ },
+ {
+  "id": "bachupally",
+  "name": "Bachupally",
+  "aliases": [],
+  "seen": 4
+ },
+ {
+  "id": "badangpet",
+  "name": "Badangpet",
+  "aliases": [],
+  "seen": 10
+ },
+ {
+  "id": "bahadurpura",
+  "name": "Bahadurpura",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "balaji-layout",
+  "name": "Balaji Layout",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "balajinagar",
+  "name": "Balajinagar",
+  "aliases": [
+   "Balaji Nagar"
+  ],
+  "seen": 7
+ },
+ {
+  "id": "balamrai-checkpost",
+  "name": "Balamrai Checkpost",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "balamrai-pump-house",
+  "name": "Balamrai Pump House",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "balanagar",
+  "name": "Balanagar",
+  "aliases": [],
+  "seen": 6
+ },
+ {
+  "id": "balapur",
+  "name": "Balapur",
+  "aliases": [],
+  "seen": 8
+ },
+ {
+  "id": "balsetty-khet",
+  "name": "Balsetty Khet",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "bandlaguda",
+  "name": "Bandlaguda",
+  "aliases": [],
+  "seen": 13
+ },
+ {
+  "id": "bandlaguda-bhojagutta",
+  "name": "Bandlaguda Bhojagutta",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "banjara-hills",
+  "name": "Banjara Hills",
+  "aliases": [],
+  "seen": 10
+ },
+ {
+  "id": "banjara-nagar",
+  "name": "Banjara Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "bansilalpet",
+  "name": "Bansilalpet",
+  "aliases": [],
+  "seen": 4
+ },
+ {
+  "id": "barkas",
+  "name": "Barkas",
+  "aliases": [],
+  "seen": 7
+ },
+ {
+  "id": "barkas-bhojagutta",
+  "name": "Barkas Bhojagutta",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "beeramguda",
+  "name": "Beeramguda",
+  "aliases": [
+   "Biramguda"
+  ],
+  "seen": 11
+ },
+ {
+  "id": "beerappagadda",
+  "name": "Beerappagadda",
+  "aliases": [
+   "Berrappagadda"
+  ],
+  "seen": 7
+ },
+ {
+  "id": "begumpet",
+  "name": "Begumpet",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "begumpet-airport",
+  "name": "Begumpet Airport",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "bhagathsingh-nagar",
+  "name": "Bhagathsingh nagar",
+  "aliases": [
+   "Bhagat Singh Nagar"
+  ],
+  "seen": 5
+ },
+ {
+  "id": "bhagyanagar",
+  "name": "Bhagyanagar",
+  "aliases": [],
+  "seen": 5
+ },
+ {
+  "id": "bhagyanagar-colony",
+  "name": "Bhagyanagar Colony",
+  "aliases": [],
+  "seen": 5
+ },
+ {
+  "id": "bharat-nagar",
+  "name": "Bharat Nagar",
+  "aliases": [
+   "Bharath Nagar",
+   "Bharathnagar",
+   "Bharatnagar"
+  ],
+  "seen": 10
+ },
+ {
+  "id": "bhavani-nagar",
+  "name": "Bhavani Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "bhavani-nagar-colony",
+  "name": "Bhavani Nagar colony",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "bhel",
+  "name": "BHEL",
+  "aliases": [],
+  "seen": 5
+ },
+ {
+  "id": "bhel-factory",
+  "name": "BHEL Factory",
+  "aliases": [],
+  "seen": 4
+ },
+ {
+  "id": "bhel-township",
+  "name": "BHEL Township",
+  "aliases": [],
+  "seen": 3
+ },
+ {
+  "id": "bhojagutta",
+  "name": "Bhojagutta",
+  "aliases": [
+   "Bhojgutta"
+  ],
+  "seen": 13
+ },
+ {
+  "id": "bholakpur",
+  "name": "Bholakpur",
+  "aliases": [],
+  "seen": 6
+ },
+ {
+  "id": "bholakpur-partial",
+  "name": "Bholakpur (partial)",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "bjr-nagar",
+  "name": "BJR Nagar",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "bn-reddy-nagar",
+  "name": "BN Reddy Nagar",
+  "aliases": [
+   "BN Reddynagar"
+  ],
+  "seen": 7
+ },
+ {
+  "id": "boduppal",
+  "name": "Boduppal",
+  "aliases": [],
+  "seen": 12
+ },
+ {
+  "id": "bogulakunta",
+  "name": "Bogulakunta",
+  "aliases": [
+   "Boggulakunta"
+  ],
+  "seen": 3
+ },
+ {
+  "id": "bollaram",
+  "name": "Bollaram",
+  "aliases": [],
+  "seen": 5
+ },
+ {
+  "id": "bollaram-industrial",
+  "name": "Bollaram Industrial",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "borabanda",
+  "name": "Borabanda",
+  "aliases": [],
+  "seen": 9
+ },
+ {
+  "id": "bouddha-nagar",
+  "name": "Bouddha Nagar",
+  "aliases": [
+   "Boudhanagar"
+  ],
+  "seen": 3
+ },
+ {
+  "id": "boudhnagar",
+  "name": "Boudhnagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "bowenpally",
+  "name": "Bowenpally",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "bowrampet",
+  "name": "Bowrampet",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "brahma-shankar-nagar",
+  "name": "Brahma Shankar Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "bs-makta",
+  "name": "BS Makta",
+  "aliases": [
+   "BS Maktha"
+  ],
+  "seen": 3
+ },
+ {
+  "id": "buddh-nagar",
+  "name": "Buddh Nagar",
+  "aliases": [],
+  "seen": 4
+ },
+ {
+  "id": "buddha-nagar",
+  "name": "Buddha Nagar",
+  "aliases": [],
+  "seen": 4
+ },
+ {
+  "id": "budvel",
+  "name": "Budvel",
+  "aliases": [
+   "Budwel"
+  ],
+  "seen": 9
+ },
+ {
+  "id": "cantonment",
+  "name": "Cantonment",
+  "aliases": [],
+  "seen": 6
+ },
+ {
+  "id": "certain-in-dilsukhnagar",
+  "name": "certain in Dilsukhnagar",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "chaitanya-basti",
+  "name": "Chaitanya Basti",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "chanakyapuri",
+  "name": "Chanakyapuri",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "chanchalguda",
+  "name": "Chanchalguda",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "chandanagar",
+  "name": "Chandanagar",
+  "aliases": [
+   "Chandnagar"
+  ],
+  "seen": 17
+ },
+ {
+  "id": "chandulal-baradari",
+  "name": "Chandulal Baradari",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "chanikyapuri",
+  "name": "Chanikyapuri",
+  "aliases": [],
+  "seen": 3
+ },
+ {
+  "id": "charabanda-raju-colony",
+  "name": "Charabanda Raju Colony",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "charlapalli",
+  "name": "Charlapalli",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "chengicherla",
+  "name": "Chengicherla",
+  "aliases": [],
+  "seen": 9
+ },
+ {
+  "id": "chilkalguda",
+  "name": "Chilkalguda",
+  "aliases": [],
+  "seen": 3
+ },
+ {
+  "id": "chilkanagar",
+  "name": "Chilkanagar",
+  "aliases": [],
+  "seen": 4
+ },
+ {
+  "id": "chintal",
+  "name": "Chintal",
+  "aliases": [],
+  "seen": 3
+ },
+ {
+  "id": "chintal-basti",
+  "name": "Chintal Basti",
+  "aliases": [],
+  "seen": 5
+ },
+ {
+  "id": "coca-cola",
+  "name": "Coca-Cola",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "control-room",
+  "name": "Control Room",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "dammaiguda",
+  "name": "Dammaiguda",
+  "aliases": [],
+  "seen": 3
+ },
+ {
+  "id": "dar-ul-shifa",
+  "name": "Dar-ul-shifa",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "deendayal-nagar",
+  "name": "Deendayal Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "deepti-sri-nagar",
+  "name": "Deepti Sri Nagar",
+  "aliases": [
+   "Deepthi Sri Nagar",
+   "Deepti Sri Nagar Colony",
+   "Deepti Srinagar",
+   "Deeptisrinagar",
+   "Deeptisrinagar Colony"
+  ],
+  "seen": 5
+ },
+ {
+  "id": "defence-colony",
+  "name": "Defence colony",
+  "aliases": [
+   "Defence Colony"
+  ],
+  "seen": 4
+ },
+ {
+  "id": "defense-colony",
+  "name": "Defense Colony",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "devender-nagar",
+  "name": "Devender Nagar",
+  "aliases": [],
+  "seen": 3
+ },
+ {
+  "id": "devendra-nagar",
+  "name": "Devendra Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "dharmasai-shamshabad",
+  "name": "Dharmasai (Shamshabad)",
+  "aliases": [],
+  "seen": 3
+ },
+ {
+  "id": "domalguda",
+  "name": "Domalguda",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "doodh-bowli",
+  "name": "Doodh Bowli",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "doons",
+  "name": "Doons",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "doyens",
+  "name": "Doyens",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "doyens-colony",
+  "name": "Doyens Colony",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "durga-nagar",
+  "name": "Durga Nagar",
+  "aliases": [
+   "Durganagar"
+  ],
+  "seen": 11
+ },
+ {
+  "id": "elugutta",
+  "name": "Elugutta",
+  "aliases": [],
+  "seen": 4
+ },
+ {
+  "id": "erragadda",
+  "name": "Erragadda",
+  "aliases": [],
+  "seen": 19
+ },
+ {
+  "id": "erukal-basti",
+  "name": "Erukal Basti",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "esi",
+  "name": "ESI",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "ews",
+  "name": "EWS",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "fab-city",
+  "name": "Fab City",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "falaknuma",
+  "name": "Falaknuma",
+  "aliases": [],
+  "seen": 4
+ },
+ {
+  "id": "fatehnagar",
+  "name": "Fatehnagar",
+  "aliases": [
+   "Fateh Nagar"
+  ],
+  "seen": 10
+ },
+ {
+  "id": "father-balaiahnagar",
+  "name": "Father Balaiahnagar",
+  "aliases": [
+   "Father Balayya Nagar"
+  ],
+  "seen": 5
+ },
+ {
+  "id": "ferozguda",
+  "name": "Ferozguda",
+  "aliases": [
+   "Ferozeguda"
+  ],
+  "seen": 9
+ },
+ {
+  "id": "film-nagar",
+  "name": "Film Nagar",
+  "aliases": [
+   "Filmnagar"
+  ],
+  "seen": 7
+ },
+ {
+  "id": "gachibowli",
+  "name": "Gachibowli",
+  "aliases": [],
+  "seen": 12
+ },
+ {
+  "id": "gajularamaram",
+  "name": "Gajularamaram",
+  "aliases": [],
+  "seen": 7
+ },
+ {
+  "id": "gajularamaram-village",
+  "name": "Gajularamaram village",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "gandhamguda",
+  "name": "Gandhamguda",
+  "aliases": [
+   "Gandham Guda",
+   "Gandhanguda"
+  ],
+  "seen": 12
+ },
+ {
+  "id": "gandhi-nagar",
+  "name": "Gandhi Nagar",
+  "aliases": [
+   "Gandhinagar"
+  ],
+  "seen": 2
+ },
+ {
+  "id": "gandi-maisamma",
+  "name": "Gandi Maisamma",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "gandipet",
+  "name": "Gandipet",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "ganga-nagar",
+  "name": "Ganga Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "gangaram",
+  "name": "Gangaram",
+  "aliases": [],
+  "seen": 10
+ },
+ {
+  "id": "gautam-nagar",
+  "name": "Gautam Nagar",
+  "aliases": [
+   "Gautham Nagar",
+   "Gauthamnagar",
+   "Gouthamnagar",
+   "Gowthamnagar"
+  ],
+  "seen": 14
+ },
+ {
+  "id": "gayatri-nagar",
+  "name": "Gayatri Nagar",
+  "aliases": [
+   "Gayathrinagar",
+   "Gayatrinagar"
+  ],
+  "seen": 9
+ },
+ {
+  "id": "ghanpur-medchal-shamirpet",
+  "name": "Ghanpur (Medchal Shamirpet)",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "godeki-khabar",
+  "name": "Godeki Khabar",
+  "aliases": [
+   "Ghode-ki-Khabar"
+  ],
+  "seen": 4
+ },
+ {
+  "id": "gokul-plots",
+  "name": "Gokul Plots",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "golconda",
+  "name": "Golconda",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "golden-heights",
+  "name": "Golden Heights",
+  "aliases": [],
+  "seen": 10
+ },
+ {
+  "id": "goods-shed-road",
+  "name": "Goods Shed Road",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "gopal-nagar",
+  "name": "Gopal Nagar",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "gundlapochampally",
+  "name": "Gundlapochampally",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "gunfoundry",
+  "name": "Gunfoundry",
+  "aliases": [],
+  "seen": 4
+ },
+ {
+  "id": "gunrock",
+  "name": "Gunrock",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "gurramguda",
+  "name": "Gurramguda",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "habsiguda",
+  "name": "Habsiguda",
+  "aliases": [],
+  "seen": 8
+ },
+ {
+  "id": "hafeezpet",
+  "name": "Hafeezpet",
+  "aliases": [
+   "Hafizpet"
+  ],
+  "seen": 12
+ },
+ {
+  "id": "hakimpet",
+  "name": "Hakimpet",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "hakimpet-airforce",
+  "name": "Hakimpet Airforce",
+  "aliases": [
+   "Hakimpet Air Force"
+  ],
+  "seen": 2
+ },
+ {
+  "id": "hal-colony",
+  "name": "HAL Colony",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "hanuman-chowk",
+  "name": "Hanuman Chowk",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "hardware-park",
+  "name": "Hardware Park",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "hasmathpet",
+  "name": "Hasmathpet",
+  "aliases": [
+   "Hashmathpet",
+   "Hashmatpet",
+   "Hasmatpet"
+  ],
+  "seen": 17
+ },
+ {
+  "id": "hassan-nagar",
+  "name": "Hassan Nagar",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "hcy",
+  "name": "HCY",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "hf-nagar",
+  "name": "HF Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "hig",
+  "name": "HIG",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "hindi-nagar",
+  "name": "Hindi Nagar",
+  "aliases": [],
+  "seen": 4
+ },
+ {
+  "id": "hmt-nagar",
+  "name": "HMT Nagar",
+  "aliases": [],
+  "seen": 4
+ },
+ {
+  "id": "hmt-society",
+  "name": "HMT Society",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "housing-board",
+  "name": "Housing Board",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "hp-road",
+  "name": "HP Road",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "huda-colony",
+  "name": "HUDA Colony",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "hyderabad-central-university",
+  "name": "Hyderabad Central University",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "hyderabad-metropolitan-water-supply",
+  "name": "Hyderabad Metropolitan Water Supply",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "hyderguda",
+  "name": "Hyderguda",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "hydernagar",
+  "name": "Hydernagar",
+  "aliases": [
+   "Hyder Nagar"
+  ],
+  "seen": 6
+ },
+ {
+  "id": "ida",
+  "name": "IDA",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "indian-school-of-business-isb",
+  "name": "Indian School of Business (ISB)",
+  "aliases": [],
+  "seen": 4
+ },
+ {
+  "id": "indira-nagar",
+  "name": "Indira Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "jagadgirigutta",
+  "name": "Jagadgirigutta",
+  "aliases": [],
+  "seen": 9
+ },
+ {
+  "id": "jahanuma",
+  "name": "Jahanuma",
+  "aliases": [],
+  "seen": 4
+ },
+ {
+  "id": "jai-bhim-nagar",
+  "name": "Jai Bhim Nagar",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "jalpally",
+  "name": "Jalpally",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "janata-nagar",
+  "name": "Janata Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "jangammet",
+  "name": "Jangammet",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "jawaharnagar",
+  "name": "Jawaharnagar",
+  "aliases": [
+   "Jawahar Nagar"
+  ],
+  "seen": 2
+ },
+ {
+  "id": "jeedimetla",
+  "name": "Jeedimetla",
+  "aliases": [],
+  "seen": 6
+ },
+ {
+  "id": "jinkalawada",
+  "name": "Jinkalawada",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "jp-nagar",
+  "name": "JP Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "jubilee-hills",
+  "name": "Jubilee Hills",
+  "aliases": [],
+  "seen": 17
+ },
+ {
+  "id": "jyothi-nagar",
+  "name": "Jyothi Nagar",
+  "aliases": [
+   "Jyothinagar",
+   "Jyoti Nagar"
+  ],
+  "seen": 11
+ },
+ {
+  "id": "kailasagiri",
+  "name": "Kailasagiri",
+  "aliases": [
+   "Kailasgiri"
+  ],
+  "seen": 2
+ },
+ {
+  "id": "kailasgiri-old",
+  "name": "Kailasgiri old",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "kailash-hills",
+  "name": "Kailash Hills",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "kaiser-nagar",
+  "name": "Kaiser Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "kaithlapur",
+  "name": "Kaithlapur",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "kalavati-nagar",
+  "name": "Kalavati Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "kammaguda",
+  "name": "Kammaguda",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "karmik-nagar",
+  "name": "Karmik Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "karwan",
+  "name": "Karwan",
+  "aliases": [],
+  "seen": 3
+ },
+ {
+  "id": "kavadiguda",
+  "name": "Kavadiguda",
+  "aliases": [
+   "Kawadiguda"
+  ],
+  "seen": 3
+ },
+ {
+  "id": "kavuri-hills",
+  "name": "Kavuri Hills",
+  "aliases": [],
+  "seen": 6
+ },
+ {
+  "id": "keesara",
+  "name": "Keesara",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "khanapur",
+  "name": "Khanapur",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "kishan-bagh",
+  "name": "Kishan Bagh",
+  "aliases": [],
+  "seen": 4
+ },
+ {
+  "id": "kismatpur",
+  "name": "Kismatpur",
+  "aliases": [],
+  "seen": 11
+ },
+ {
+  "id": "kokapet",
+  "name": "Kokapet",
+  "aliases": [],
+  "seen": 4
+ },
+ {
+  "id": "kompally",
+  "name": "Kompally",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "kondapur",
+  "name": "Kondapur",
+  "aliases": [],
+  "seen": 8
+ },
+ {
+  "id": "kphb-colony",
+  "name": "KPHB Colony",
+  "aliases": [
+   "KPHB",
+   "KPHB Housing Board"
+  ],
+  "seen": 20
+ },
+ {
+  "id": "kukatpally",
+  "name": "Kukatpally",
+  "aliases": [],
+  "seen": 15
+ },
+ {
+  "id": "lakshmi-nagar",
+  "name": "Lakshmi Nagar",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "lalaguda",
+  "name": "Lalaguda",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "lalapet",
+  "name": "Lalapet",
+  "aliases": [],
+  "seen": 15
+ },
+ {
+  "id": "langar-houz",
+  "name": "Langar Houz",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "langer-houz",
+  "name": "Langer Houz",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "lbs-nagar",
+  "name": "LBS Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "lenin-nagar",
+  "name": "Lenin Nagar",
+  "aliases": [],
+  "seen": 4
+ },
+ {
+  "id": "lig",
+  "name": "LIG",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "lingampally",
+  "name": "Lingampally",
+  "aliases": [
+   "Lingampalli"
+  ],
+  "seen": 10
+ },
+ {
+  "id": "machabollaram",
+  "name": "Machabollaram",
+  "aliases": [
+   "Machabolaram"
+  ],
+  "seen": 5
+ },
+ {
+  "id": "madhapur",
+  "name": "Madhapur",
+  "aliases": [],
+  "seen": 18
+ },
+ {
+  "id": "madhuban",
+  "name": "Madhuban",
+  "aliases": [],
+  "seen": 12
+ },
+ {
+  "id": "madhura-nagar",
+  "name": "Madhura Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "madinaguda",
+  "name": "Madinaguda",
+  "aliases": [
+   "Madeenaguda"
+  ],
+  "seen": 12
+ },
+ {
+  "id": "mahabub-mansion",
+  "name": "Mahabub Mansion",
+  "aliases": [
+   "Mahabub mansion",
+   "Mahbuob Mansion"
+  ],
+  "seen": 3
+ },
+ {
+  "id": "mahendra-hills",
+  "name": "Mahendra Hills",
+  "aliases": [
+   "Mahindra Hills"
+  ],
+  "seen": 3
+ },
+ {
+  "id": "mailardevpally",
+  "name": "Mailardevpally",
+  "aliases": [
+   "Mylardevpally"
+  ],
+  "seen": 2
+ },
+ {
+  "id": "maisaram",
+  "name": "Maisaram",
+  "aliases": [],
+  "seen": 11
+ },
+ {
+  "id": "maitri-nagar",
+  "name": "Maitri Nagar",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "malaysian-township",
+  "name": "Malaysian Township",
+  "aliases": [],
+  "seen": 4
+ },
+ {
+  "id": "malkajgiri",
+  "name": "Malkajgiri",
+  "aliases": [],
+  "seen": 3
+ },
+ {
+  "id": "mallapur",
+  "name": "Mallapur",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "mallepally",
+  "name": "Mallepally",
+  "aliases": [],
+  "seen": 5
+ },
+ {
+  "id": "mallikarjuna-nagar",
+  "name": "Mallikarjuna Nagar",
+  "aliases": [],
+  "seen": 4
+ },
+ {
+  "id": "mallikarjuna-nagar-phase-i",
+  "name": "Mallikarjuna Nagar (Phase I)",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "manchirevula",
+  "name": "Manchirevula",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "manik-chand",
+  "name": "Manik Chand",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "manikonda",
+  "name": "Manikonda",
+  "aliases": [],
+  "seen": 6
+ },
+ {
+  "id": "manneguda",
+  "name": "Manneguda",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "marredpally",
+  "name": "Marredpally",
+  "aliases": [
+   "Maredpally"
+  ],
+  "seen": 8
+ },
+ {
+  "id": "maruthinagar",
+  "name": "Maruthinagar",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "mayuri-nagar",
+  "name": "Mayuri Nagar",
+  "aliases": [],
+  "seen": 4
+ },
+ {
+  "id": "medipalli",
+  "name": "Medipalli",
+  "aliases": [],
+  "seen": 5
+ },
+ {
+  "id": "meerpet",
+  "name": "Meerpet",
+  "aliases": [],
+  "seen": 4
+ },
+ {
+  "id": "mehdipatnam",
+  "name": "Mehdipatnam",
+  "aliases": [],
+  "seen": 3
+ },
+ {
+  "id": "mekalamandi",
+  "name": "Mekalamandi",
+  "aliases": [],
+  "seen": 12
+ },
+ {
+  "id": "mes",
+  "name": "MES",
+  "aliases": [],
+  "seen": 14
+ },
+ {
+  "id": "mettuguda",
+  "name": "Mettuguda",
+  "aliases": [],
+  "seen": 4
+ },
+ {
+  "id": "mig-i",
+  "name": "MIG-I",
+  "aliases": [
+   "MIG I"
+  ],
+  "seen": 4
+ },
+ {
+  "id": "migh",
+  "name": "MIGH",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "mir-alam",
+  "name": "Mir Alam",
+  "aliases": [
+   "Miralam"
+  ],
+  "seen": 6
+ },
+ {
+  "id": "misrigunj",
+  "name": "Misrigunj",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "miyapur",
+  "name": "Miyapur",
+  "aliases": [],
+  "seen": 16
+ },
+ {
+  "id": "mm-pahad",
+  "name": "MM Pahad",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "moghalpura",
+  "name": "Moghalpura",
+  "aliases": [],
+  "seen": 4
+ },
+ {
+  "id": "moosapet",
+  "name": "Moosapet",
+  "aliases": [],
+  "seen": 14
+ },
+ {
+  "id": "motinagar",
+  "name": "Motinagar",
+  "aliases": [],
+  "seen": 5
+ },
+ {
+  "id": "moula-ali",
+  "name": "Moula Ali",
+  "aliases": [
+   "Maulali",
+   "Moula-Ali",
+   "Moulali"
+  ],
+  "seen": 8
+ },
+ {
+  "id": "ms-makta",
+  "name": "MS Makta",
+  "aliases": [
+   "MS Maktha"
+  ],
+  "seen": 3
+ },
+ {
+  "id": "mytas",
+  "name": "Mytas",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "nacharam",
+  "name": "Nacharam",
+  "aliases": [],
+  "seen": 10
+ },
+ {
+  "id": "nagaram",
+  "name": "Nagaram",
+  "aliases": [],
+  "seen": 3
+ },
+ {
+  "id": "nagole",
+  "name": "Nagole",
+  "aliases": [],
+  "seen": 5
+ },
+ {
+  "id": "nallagandla",
+  "name": "Nallagandla",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "nallagutta",
+  "name": "Nallagutta",
+  "aliases": [],
+  "seen": 5
+ },
+ {
+  "id": "nampally",
+  "name": "Nampally",
+  "aliases": [],
+  "seen": 4
+ },
+ {
+  "id": "nampally-south-central-railway",
+  "name": "Nampally South Central Railway",
+  "aliases": [],
+  "seen": 3
+ },
+ {
+  "id": "nandu-nagar",
+  "name": "Nandu Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "narayanguda",
+  "name": "Narayanguda",
+  "aliases": [
+   "Narayanaguda"
+  ],
+  "seen": 3
+ },
+ {
+  "id": "narsingi",
+  "name": "Narsingi",
+  "aliases": [],
+  "seen": 5
+ },
+ {
+  "id": "narsingi-municipalities",
+  "name": "Narsingi municipalities",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "national-police-academy",
+  "name": "National Police Academy",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "navodaya-nagar",
+  "name": "Navodaya Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "neemkar-nagar",
+  "name": "Neemkar Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "neknampur",
+  "name": "Neknampur",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "new-mla-quarters",
+  "name": "New MLA Quarters",
+  "aliases": [],
+  "seen": 4
+ },
+ {
+  "id": "nims",
+  "name": "NIMS",
+  "aliases": [],
+  "seen": 3
+ },
+ {
+  "id": "nizampet",
+  "name": "Nizampet",
+  "aliases": [],
+  "seen": 8
+ },
+ {
+  "id": "north-lallaguda",
+  "name": "North Lallaguda",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "npa",
+  "name": "NPA",
+  "aliases": [],
+  "seen": 4
+ },
+ {
+  "id": "nrr-puram-sites-1",
+  "name": "NRR Puram Sites 1",
+  "aliases": [
+   "NRR Puram Site 1"
+  ],
+  "seen": 2
+ },
+ {
+  "id": "nscb-nagar",
+  "name": "NSCB Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "ntr-nagar",
+  "name": "NTR Nagar",
+  "aliases": [],
+  "seen": 3
+ },
+ {
+  "id": "ntr-nagar-basti",
+  "name": "NTR Nagar basti",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "number-9",
+  "name": "Number 9",
+  "aliases": [
+   "9 Number",
+   "No 9",
+   "No. 9"
+  ],
+  "seen": 5
+ },
+ {
+  "id": "old-mallepally",
+  "name": "Old Mallepally",
+  "aliases": [],
+  "seen": 4
+ },
+ {
+  "id": "old-peerzadiguda",
+  "name": "Old Peerzadiguda",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "om-nagar",
+  "name": "Om Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "padmarao-nagar",
+  "name": "Padmarao Nagar",
+  "aliases": [],
+  "seen": 4
+ },
+ {
+  "id": "patancheru",
+  "name": "Patancheru",
+  "aliases": [],
+  "seen": 3
+ },
+ {
+  "id": "patancheru-industrial",
+  "name": "Patancheru Industrial",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "patherghatti",
+  "name": "Patherghatti",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "patigadda",
+  "name": "Patigadda",
+  "aliases": [],
+  "seen": 8
+ },
+ {
+  "id": "pattigutta",
+  "name": "Pattigutta",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "pdp",
+  "name": "PDP",
+  "aliases": [],
+  "seen": 7
+ },
+ {
+  "id": "pedda-amberpet",
+  "name": "Pedda Amberpet",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "peddamma-nagar",
+  "name": "Peddamma Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "peerzadiguda",
+  "name": "Peerzadiguda",
+  "aliases": [
+   "Peerjadiguda"
+  ],
+  "seen": 10
+ },
+ {
+  "id": "pocharam",
+  "name": "Pocharam",
+  "aliases": [],
+  "seen": 6
+ },
+ {
+  "id": "prabhakar-reddy-nagar",
+  "name": "Prabhakar Reddy Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "prabhat-nagar",
+  "name": "Prabhat Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "pragathi-nagar",
+  "name": "Pragathi Nagar",
+  "aliases": [
+   "Pragati Nagar",
+   "Pragatinagar"
+  ],
+  "seen": 7
+ },
+ {
+  "id": "prakash-nagar",
+  "name": "Prakash Nagar",
+  "aliases": [
+   "Prakashnagar"
+  ],
+  "seen": 13
+ },
+ {
+  "id": "prasanna-nagar",
+  "name": "Prasanna Nagar",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "prashanth-nagar",
+  "name": "Prashanth Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "prashasan-nagar",
+  "name": "Prashasan Nagar",
+  "aliases": [
+   "Prashasannagar"
+  ],
+  "seen": 16
+ },
+ {
+  "id": "prashasan-nagar-partial",
+  "name": "Prashasan Nagar (partial)",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "pratibha-nagar",
+  "name": "Pratibha Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "prem-nagar",
+  "name": "Prem Nagar",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "puppalguda",
+  "name": "Puppalguda",
+  "aliases": [
+   "Puppalaguda"
+  ],
+  "seen": 2
+ },
+ {
+  "id": "quthbullapur",
+  "name": "Quthbullapur",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "radhika",
+  "name": "Radhika",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "raghavendra-colony",
+  "name": "Raghavendra Colony",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "rahmat-nagar",
+  "name": "Rahmat Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "rahmat-nagar-high-level",
+  "name": "Rahmat Nagar High Level",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "rail-vihar",
+  "name": "Rail Vihar",
+  "aliases": [],
+  "seen": 4
+ },
+ {
+  "id": "railways",
+  "name": "Railways",
+  "aliases": [],
+  "seen": 6
+ },
+ {
+  "id": "raj-nagar",
+  "name": "Raj Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "rajendranagar",
+  "name": "Rajendranagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "rajiv-gandhi-nagar",
+  "name": "Rajiv Gandhi Nagar",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "ramanthapur",
+  "name": "Ramanthapur",
+  "aliases": [
+   "Ramantapur"
+  ],
+  "seen": 9
+ },
+ {
+  "id": "ramgopalpet",
+  "name": "Ramgopalpet",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "rampally",
+  "name": "Rampally",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "rc-puram",
+  "name": "RC Puram",
+  "aliases": [
+   "R C Puram",
+   "R.C. Puram",
+   "Ramachandrapuram",
+   "Ramachandrapuram (R C Puram)"
+  ],
+  "seen": 13
+ },
+ {
+  "id": "red-hills",
+  "name": "Red Hills",
+  "aliases": [],
+  "seen": 4
+ },
+ {
+  "id": "reddy-s-labs",
+  "name": "Reddy’s Labs",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "renuka-nagar",
+  "name": "Renuka Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "riasat-nagar",
+  "name": "Riasat Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "riayasathnagar",
+  "name": "Riayasathnagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "roda-mistri-nagar",
+  "name": "Roda Mistri Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "sahebnagar",
+  "name": "Sahebnagar",
+  "aliases": [
+   "Saheb Nagar"
+  ],
+  "seen": 12
+ },
+ {
+  "id": "saibaba-nagar",
+  "name": "Saibaba Nagar",
+  "aliases": [],
+  "seen": 3
+ },
+ {
+  "id": "saidabad",
+  "name": "Saidabad",
+  "aliases": [],
+  "seen": 3
+ },
+ {
+  "id": "sainathpuram",
+  "name": "Sainathpuram",
+  "aliases": [],
+  "seen": 5
+ },
+ {
+  "id": "sainik-puri",
+  "name": "Sainik Puri",
+  "aliases": [
+   "Sainikpuri"
+  ],
+  "seen": 2
+ },
+ {
+  "id": "samathanagar",
+  "name": "Samathanagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "sanathnagar",
+  "name": "Sanathnagar",
+  "aliases": [
+   "Sanath Nagar"
+  ],
+  "seen": 8
+ },
+ {
+  "id": "sanjay-gandhi-nagar",
+  "name": "Sanjay Gandhi Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "santosh-nagar",
+  "name": "Santosh Nagar",
+  "aliases": [
+   "Santhoshnagar"
+  ],
+  "seen": 3
+ },
+ {
+  "id": "santoshgiri",
+  "name": "Santoshgiri",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "sardar-patel-nagar",
+  "name": "Sardar Patel Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "saroor-nagar",
+  "name": "Saroor Nagar",
+  "aliases": [
+   "Saroornagar"
+  ],
+  "seen": 3
+ },
+ {
+  "id": "sathya-sai-nagar",
+  "name": "Sathya Sai Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "sbi-training-center",
+  "name": "SBI Training Center",
+  "aliases": [
+   "SBI Training Centre"
+  ],
+  "seen": 3
+ },
+ {
+  "id": "sc-bose-nagar",
+  "name": "SC Bose Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "sc-st-bc-colony",
+  "name": "SC/ST/BC Colony",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "scr",
+  "name": "SCR",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "secretariat",
+  "name": "Secretariat",
+  "aliases": [],
+  "seen": 4
+ },
+ {
+  "id": "secunderabad-cantonment",
+  "name": "Secunderabad Cantonment",
+  "aliases": [],
+  "seen": 4
+ },
+ {
+  "id": "secunderabad-cantonment-board",
+  "name": "Secunderabad Cantonment Board",
+  "aliases": [],
+  "seen": 4
+ },
+ {
+  "id": "serilingampally",
+  "name": "Serilingampally",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "shaikpet",
+  "name": "Shaikpet",
+  "aliases": [
+   "Sheikhpet",
+   "Sheikpet"
+  ],
+  "seen": 0
+ },
+ {
+  "id": "shaikpet-allabanda",
+  "name": "Shaikpet Allabanda",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "shamshabad",
+  "name": "Shamshabad",
+  "aliases": [],
+  "seen": 13
+ },
+ {
+  "id": "shapur",
+  "name": "Shapur",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "shapurnagar",
+  "name": "Shapurnagar",
+  "aliases": [
+   "Shapur Nagar"
+  ],
+  "seen": 6
+ },
+ {
+  "id": "shastri-marg",
+  "name": "Shastri Marg",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "shastrinagar",
+  "name": "Shastrinagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "shastripuram",
+  "name": "Shastripuram",
+  "aliases": [
+   "Sastripuram"
+  ],
+  "seen": 16
+ },
+ {
+  "id": "shiva-ganga-colony",
+  "name": "Shiva Ganga colony",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "shiva-shankar-nagar",
+  "name": "Shiva Shankar Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "shivam",
+  "name": "Shivam",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "shivamma-basti",
+  "name": "Shivamma basti",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "similarly",
+  "name": "Similarly",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "sitaphalmandi",
+  "name": "Sitaphalmandi",
+  "aliases": [
+   "Seethaphalmandi"
+  ],
+  "seen": 5
+ },
+ {
+  "id": "sitarambagh",
+  "name": "Sitarambagh",
+  "aliases": [
+   "Seetarambagh",
+   "Seetharambagh"
+  ],
+  "seen": 4
+ },
+ {
+  "id": "snehapuri",
+  "name": "Snehapuri",
+  "aliases": [],
+  "seen": 4
+ },
+ {
+  "id": "somajiguda",
+  "name": "Somajiguda",
+  "aliases": [],
+  "seen": 9
+ },
+ {
+  "id": "south-central-railway",
+  "name": "South Central Railway",
+  "aliases": [],
+  "seen": 5
+ },
+ {
+  "id": "spr-hills",
+  "name": "SPR Hills",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "sr-nagar",
+  "name": "SR Nagar",
+  "aliases": [
+   "S R Nagar",
+   "S. R. Nagar",
+   "S.R. Nagar",
+   "S.R.Nagar",
+   "SRNagar"
+  ],
+  "seen": 16
+ },
+ {
+  "id": "sri-krishna-colony",
+  "name": "Sri Krishna colony",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "sri-sai-hills",
+  "name": "Sri Sai Hills",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "sri-sai-rtc-colony",
+  "name": "Sri Sai RTC colony",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "srinivasanagar",
+  "name": "Srinivasanagar",
+  "aliases": [
+   "Srinivas Nagar"
+  ],
+  "seen": 2
+ },
+ {
+  "id": "sriram-colony",
+  "name": "Sriram Colony",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "srisri-nagar",
+  "name": "Srisri Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "srt-nagar",
+  "name": "SRT Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "suchitra",
+  "name": "Suchitra",
+  "aliases": [],
+  "seen": 5
+ },
+ {
+  "id": "suleman-nagar",
+  "name": "Suleman Nagar",
+  "aliases": [
+   "Sulemanagar",
+   "Sulemannagar"
+  ],
+  "seen": 13
+ },
+ {
+  "id": "suprabhat-nagar",
+  "name": "Suprabhat Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "suraram",
+  "name": "Suraram",
+  "aliases": [],
+  "seen": 6
+ },
+ {
+  "id": "suraram-colony",
+  "name": "Suraram Colony",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "suraram-village",
+  "name": "Suraram Village",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "swaraj-nagar",
+  "name": "Swaraj Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "tarnaka",
+  "name": "Tarnaka",
+  "aliases": [],
+  "seen": 13
+ },
+ {
+  "id": "tarnaka-neighbourhoods",
+  "name": "Tarnaka neighbourhoods",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "tattikhana",
+  "name": "Tattikhana",
+  "aliases": [
+   "Tatikana",
+   "Tatti Khana",
+   "Thattikhana"
+  ],
+  "seen": 14
+ },
+ {
+  "id": "tellapur",
+  "name": "Tellapur",
+  "aliases": [],
+  "seen": 3
+ },
+ {
+  "id": "telugu-thalli-nagar",
+  "name": "Telugu Thalli Nagar",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "thumkunta",
+  "name": "Thumkunta",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "tolichowki",
+  "name": "Tolichowki",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "trishul-lines",
+  "name": "Trishul Lines",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "tsiic-colony",
+  "name": "TSIIC Colony",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "tukkuguda",
+  "name": "Tukkuguda",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "under-transmission-line",
+  "name": "under transmission line",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "university-of-hyderabad",
+  "name": "University of Hyderabad",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "uppal",
+  "name": "Uppal",
+  "aliases": [],
+  "seen": 11
+ },
+ {
+  "id": "ushodaya",
+  "name": "Ushodaya",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "vaishali-nagar",
+  "name": "Vaishali Nagar",
+  "aliases": [
+   "Vaishalinagar"
+  ],
+  "seen": 9
+ },
+ {
+  "id": "vaishnavi-nagar",
+  "name": "Vaishnavi Nagar",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "vajpainagar",
+  "name": "Vajpainagar",
+  "aliases": [
+   "Vajpayee Nagar"
+  ],
+  "seen": 5
+ },
+ {
+  "id": "vanasthalipuram",
+  "name": "Vanasthalipuram",
+  "aliases": [],
+  "seen": 13
+ },
+ {
+  "id": "vasanthnagar",
+  "name": "Vasanthnagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "vasavi-nagar",
+  "name": "Vasavi Nagar",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "vastu-colony",
+  "name": "Vastu colony",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "vema-reddy-nagar",
+  "name": "Vema Reddy Nagar",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "vengal-rao-nagar",
+  "name": "Vengal Rao Nagar",
+  "aliases": [
+   "Vengalrao Nagar"
+  ],
+  "seen": 7
+ },
+ {
+  "id": "venkat-reddy-nagar",
+  "name": "Venkat Reddy Nagar",
+  "aliases": [
+   "Venkata Reddy Nagar"
+  ],
+  "seen": 4
+ },
+ {
+  "id": "venkat-sai-nagar",
+  "name": "Venkat Sai Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "venkatagiri",
+  "name": "Venkatagiri",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "venkatapuram",
+  "name": "Venkatapuram",
+  "aliases": [],
+  "seen": 5
+ },
+ {
+  "id": "venkateshwara-nagar",
+  "name": "Venkateshwara Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "venkatrao-nagar",
+  "name": "Venkatrao Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "vijayanagar-colony",
+  "name": "Vijayanagar Colony",
+  "aliases": [],
+  "seen": 4
+ },
+ {
+  "id": "vinay-nagar",
+  "name": "Vinay Nagar",
+  "aliases": [
+   "Vinaynagar"
+  ],
+  "seen": 3
+ },
+ {
+  "id": "vinayak-nagar",
+  "name": "Vinayak Nagar",
+  "aliases": [
+   "Vinayaknagar"
+  ],
+  "seen": 6
+ },
+ {
+  "id": "vinayak-rao-nagar",
+  "name": "Vinayak Rao Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "vishwakarma-colony",
+  "name": "Vishwakarma Colony",
+  "aliases": [],
+  "seen": 2
+ },
+ {
+  "id": "vivekanandanagar",
+  "name": "Vivekanandanagar",
+  "aliases": [
+   "Vivekananda Nagar"
+  ],
+  "seen": 5
+ },
+ {
+  "id": "waddar-basti",
+  "name": "Waddar Basti",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "while-sanjay-nagar",
+  "name": "while Sanjay Nagar",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "yadav-basti",
+  "name": "Yadav Basti",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "yakutpura",
+  "name": "Yakutpura",
+  "aliases": [],
+  "seen": 3
+ },
+ {
+  "id": "yapral",
+  "name": "Yapral",
+  "aliases": [],
+  "seen": 5
+ },
+ {
+  "id": "yellammabanda",
+  "name": "Yellammabanda",
+  "aliases": [
+   "Yellamma Banda"
+  ],
+  "seen": 5
+ },
+ {
+  "id": "yellareddyguda",
+  "name": "Yellareddyguda",
+  "aliases": [],
+  "seen": 8
+ },
+ {
+  "id": "yousufguda",
+  "name": "Yousufguda",
+  "aliases": [],
+  "seen": 1
+ },
+ {
+  "id": "zilla-basti",
+  "name": "Zilla Basti",
+  "aliases": [],
+  "seen": 1
+ }
+]

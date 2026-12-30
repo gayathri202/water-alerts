@@ -1,0 +1,42 @@
+# Checks the news feeds every 30 minutes and publishes the page with GitHub Pages
+# (Settings > Pages > Source: GitHub Actions).
+# The notice history lives in a workflow cache, not in the repository, because it
+# holds full newspaper articles.
+name: Update water cuts page
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Restore notice history
+        uses: actions/cache@v4
+        with:
+          path: wateralerts.db
+          key: notices-${{ github.run_id }}
+          restore-keys: notices-
+      - name: Check feeds and rebuild the page
+        run: python -m wateralerts --db wateralerts.db check --out site --page-url "https://gayathri202.github.io/water-alerts/"
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4

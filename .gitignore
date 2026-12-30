@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+wateralerts.db
+site/
+site-demo/
+# Saved newspaper articles used by the tests: kept locally, not published.
+tests/fixtures/*.xml
+tests/fixtures/articles.json
