@@ -142,6 +142,25 @@ a.a:hover{outline:1px solid var(--line)}
 footer{color:var(--muted);font-size:.85rem;margin:34px 0 40px;border-top:1px solid var(--line);padding-top:6px}
 footer p{margin:10px 0}
 footer b{color:var(--ink)}
+.maker{display:flex;flex-direction:column;align-items:center;gap:10px;margin:26px 0 6px}
+.maker-card{position:relative;display:inline-flex;align-items:center;gap:12px;padding:10px 18px 10px 10px;border-radius:999px;
+  text-decoration:none;color:var(--ink);background:var(--card);isolation:isolate;box-shadow:0 6px 22px rgb(14 74 138/.18);transition:transform .2s}
+.maker-card::before{content:"";position:absolute;inset:-2px;z-index:-1;border-radius:inherit;
+  background:conic-gradient(from var(--a,0deg),#3fd0e8,#7aa8ff,#1fa855,#3fd0e8);animation:spin 6s linear infinite}
+.maker-card::after{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;background:var(--card)}
+.maker-card:hover{transform:translateY(-2px)}
+.maker-card:focus-visible{outline:3px solid var(--aqua);outline-offset:4px}
+.maker-icon{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;color:#fff;
+  background:linear-gradient(150deg,var(--sea2),var(--sea))}
+.maker-icon svg{width:22px;height:22px}
+.maker-text{display:flex;flex-direction:column;line-height:1.2;text-align:left}
+.maker-by{font-size:.74rem;color:var(--muted)}
+.maker-name{font-weight:800;font-size:1.02rem;background:linear-gradient(90deg,var(--sea2),#0b8fb0);-webkit-background-clip:text;background-clip:text;color:transparent}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .maker-name{background-image:linear-gradient(90deg,#7fc4ff,#5fe0f0)}}
+:root[data-theme=dark] .maker-name{background-image:linear-gradient(90deg,#7fc4ff,#5fe0f0)}
+.maker-go{color:var(--aqua-ink);font-weight:800;transition:transform .2s}
+.maker-card:hover .maker-go{transform:translateX(3px)}
+.maker-code{font-size:.82rem;color:var(--muted)}
 .toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,120px);background:#0c1b2a;color:#fff;padding:10px 16px;border-radius:12px;
   transition:transform .3s;z-index:9}
 .toast.on{transform:translate(-50%,0)}
@@ -202,8 +221,14 @@ footer b{color:var(--ink)}
       and each cut links to every article that reported it.</p>
     <p><b>Disclaimer:</b> Not an official water board service. Times can change at short notice, so check the board's official notice
       before planning around a cut. Tap the notice link on each cut to read the original.</p>
-    <p>Made by <a href="https://github.com/gayathri202" target="_blank" rel="noopener">Gayathri Kolipaka</a> ·
-      <a href="https://github.com/gayathri202/water-alerts" target="_blank" rel="noopener">Code on GitHub</a></p>
+    <div class="maker">
+      <a class="maker-card" href="https://github.com/gayathri202" target="_blank" rel="noopener">
+        <span class="maker-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg></span>
+        <span class="maker-text"><span class="maker-by">Designed &amp; built by</span><span class="maker-name">Gayathri Kolipaka</span></span>
+        <span class="maker-go" aria-hidden="true">→</span>
+      </a>
+      <a class="maker-code" href="https://github.com/gayathri202/water-alerts" target="_blank" rel="noopener">View the code on GitHub</a>
+    </div>
   </footer>
 </main>
 <div class="toast" id="toast" role="status"></div>
