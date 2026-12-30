@@ -266,6 +266,12 @@ class TestPage(unittest.TestCase):
         self.assertNotIn("27 Dec", r["upcoming"])  # announced on 26 Dec, unknown on 22 Dec
         self.assertIn("Postponed", r["recent"])
 
+    def test_recent_share_is_past_tense(self):
+        r = self.run_page("2026-12-30T12:00:00+05:30", "gachibowli")
+        self.assertTrue(r["recentButton"])
+        self.assertRegex(r["recentShare"], r"^Update: water supply was cut in .+ on Sun, 27 Dec\. It is over now\.")
+        self.assertNotIn("store water", r["recentShare"].lower())
+
     def test_area_not_affected(self):
         r = self.run_page("2026-12-22T20:00:00+05:30", "kukatpally")
         self.assertIn("No planned cuts for Kukatpally", r["mine"])

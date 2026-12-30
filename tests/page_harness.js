@@ -33,6 +33,8 @@ console.log(JSON.stringify({
   upcoming: strip(els.upcoming.innerHTML),
   recent: strip(els.recent.innerHTML).slice(0, 400),
   share: firstWa ? decodeURIComponent(firstWa) : null,
+  recentShare: (m => m ? decodeURIComponent(m[1]) : null)(els.recent.innerHTML.match(/class="btn wa soft"[^>]*href="https:\/\/wa\.me\/\?text=([^"]+)"/)),
+  recentButton: els.recent.innerHTML.includes("Share update"),
   fold: ["Tatti Khana", "Thattikhana", "S.R. Nagar", "Peerjadiguda"].map(api.fold),
   suggest: api.suggestions("gachi").map(p => p.name),
 }, null, 1));
