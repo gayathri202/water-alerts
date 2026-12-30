@@ -70,7 +70,12 @@ cut (16 Dec 2026), and the page marks those.
   then run `python tools/build_gazetteer.py`.
 - `wateralerts/events.py`: joins reports of the same cut and applies postponements.
 - `wateralerts/site.py` and `wateralerts/page.html`: the web page, one HTML
-  file with the data inside, so any static host works.
+  file with the data inside, so any static host works. Its Map tab loads
+  Leaflet and OpenStreetMap tiles only when opened.
+- `tools/geocode.py` and `data/coords.json`: map positions for the areas,
+  looked up once from OpenStreetMap's Nominatim (one request a second, results
+  kept). Names that only match a street or a shop are left off the map. The
+  "Find map positions for areas" workflow runs it by hand or monthly.
 - `wateralerts/notify.py`: the message wording, and a pluggable push layer
   (heads-up at 7 PM the evening before, follow-up if postponed) for when
   WhatsApp or another channel is added.

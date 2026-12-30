@@ -16,6 +16,14 @@ from .sources import SOURCE_NAMES
 from .timeutil import now_ist
 
 TEMPLATE = Path(__file__).resolve().parent / "page.html"
+COORDS = Path(__file__).resolve().parent.parent / "data" / "coords.json"
+
+
+def load_coords() -> dict:
+    try:
+        return json.loads(COORDS.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
 
 
 def page_data(events: list[Event], gazetteer: list[dict], now: datetime | None = None,
@@ -35,6 +43,8 @@ def page_data(events: list[Event], gazetteer: list[dict], now: datetime | None =
         "places_with_cuts": sorted(used),
         "demo_now": now.isoformat() if demo else None,
         "source_names": SOURCE_NAMES,
+        # Map positions, only for places named in the cuts on the page.
+        "coords": {i: c for i, c in load_coords().items() if i in used and c},
     }
 
 

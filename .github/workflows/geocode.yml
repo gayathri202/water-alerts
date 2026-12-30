@@ -1,0 +1,24 @@
+# Looks up map positions for new area names, once, and saves them in
+# data/coords.json. Run by hand from the Actions tab, and once a month.
+name: Find map positions for areas
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 3 1 * *"
+permissions:
+  contents: write
+jobs:
+  geocode:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python tools/geocode.py
+      - name: Save positions
+        run: |
+          git config user.name "water-alerts-bot"
+          git config user.email "water-alerts-bot@users.noreply.github.com"
+          git add data/coords.json
+          git diff --cached --quiet || (git commit -m "Update map positions for areas" && git push)
