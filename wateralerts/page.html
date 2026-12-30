@@ -128,7 +128,9 @@ button{font:inherit;color:inherit}
 .ev .btn{padding:10px 14px;min-height:42px;font-size:.92rem}
 .empty{color:var(--muted);text-align:center;padding:26px 10px;border:1px dashed var(--line);border-radius:18px}
 .panel[hidden]{display:none}
-footer{color:var(--muted);font-size:.85rem;margin:34px 0 40px;border-top:1px solid var(--line);padding-top:16px}
+footer{color:var(--muted);font-size:.85rem;margin:34px 0 40px;border-top:1px solid var(--line);padding-top:6px}
+footer p{margin:10px 0}
+.credits b{color:var(--ink)}
 .toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,120px);background:#0c1b2a;color:#fff;padding:10px 16px;border-radius:12px;
   transition:transform .3s;z-index:9}
 .toast.on{transform:translate(-50%,0)}
@@ -173,8 +175,12 @@ footer{color:var(--muted);font-size:.85rem;margin:34px 0 40px;border-top:1px sol
   <section id="recent" class="panel" role="tabpanel" hidden></section>
 
   <footer>
-    Read automatically from HMWSSB press releases as reported in newspapers. Not an official water board service.
-    Times can change at short notice, so tap the notice link to read the original.
+    <p class="credits"><b>Credits:</b> Shutdown notices are issued by the Hyderabad Metropolitan Water Supply and Sewerage Board (HMWSSB):
+      <a href="https://x.com/HMWSSBOnline" target="_blank" rel="noopener">@HMWSSBOnline on X</a> ·
+      <a href="https://www.hyderabadwater.gov.in/" target="_blank" rel="noopener">hyderabadwater.gov.in</a>.
+      They are read from the reports in <a href="https://telanganatoday.com/" target="_blank" rel="noopener">Telangana Today</a>,
+      and each cut links to its article.</p>
+    <p>Not an official water board service. Times can change at short notice, so tap the notice link to read the original.</p>
   </footer>
 </main>
 <div class="toast" id="toast" role="status"></div>
