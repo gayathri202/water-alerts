@@ -23,16 +23,36 @@ python -m wateralerts build --out site-demo --now 2026-12-22T20:00   # a demo pa
 python -m wateralerts run                  # check every 30 minutes
 ```
 
-Tests (23, against real past notices; the page tests need Node):
+Tests (the page tests need Node):
 
 ```
 python -m unittest discover -s tests -t .
 ```
 
-The saved past notices the tests use are newspaper articles, so they are kept
-out of this repository and the tests skip without them. Save feed files into
-`tests/fixtures/` and run `python -m wateralerts import tests/fixtures/*.xml`
-to work with history locally.
+- `tests/test_synthetic.py` uses made-up notices in `tests/synthetic/`, so it
+  runs anywhere. It covers a planned cut, a postponement, a notice with no
+  times, a notice with no end time, a story that isn't a cut, failed or broken
+  feeds, stale data, vague area names and past-cut wording. GitHub runs these
+  before every publish.
+- `tests/test_wateralerts.py` checks against real past notices. Those are
+  newspaper articles, so they are kept out of this repository and these tests
+  skip without them. Save feed files into `tests/fixtures/` and run
+  `python -m wateralerts import tests/fixtures/*.xml` to work with history locally.
+
+## How the page stays honest
+
+- **Freshness:** the page is published only when every feed was read. If one
+  fails (after one retry), the run fails and the last good page stays up. The
+  page shows its last successful check and each paper's status, and turns
+  yellow when that check is over an hour old, so missing data is never shown
+  as "no cuts".
+- **Area names:** pressing Enter picks an area only when the name is exact or
+  only one area matches. Otherwise it asks you to pick, and each choice shows
+  the areas it is usually listed with, since colony names repeat across the city.
+- **Past cuts:** the page only knows the announced schedule, so a past cut reads
+  "Scheduled window ended; restoration not confirmed."
+- **Map:** positions come from OpenStreetMap and cover only part of the areas.
+  The map says how many, and the list stays the main source.
 
 ## Where the notices come from
 

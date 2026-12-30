@@ -1,11 +1,16 @@
 # Checks the news feeds every 30 minutes and publishes the page with GitHub Pages
 # (Settings > Pages > Source: GitHub Actions).
+# The tests run first, and the page is published only when every feed was read.
+# If a feed fails, the run fails and the last good page stays up; its age then
+# shows a yellow "may be out of date" warning to visitors.
+# GitHub can run scheduled jobs late or skip them when busy, so the schedule
+# avoids the top and half of the hour, when GitHub is busiest.
 # The notice history lives in a workflow cache, not in the repository, because it
 # holds full newspaper articles.
 name: Update water cuts page
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "7,37 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -33,6 +38,8 @@ jobs:
           path: wateralerts.db
           key: notices-${{ github.run_id }}
           restore-keys: notices-
+      - name: Run the tests
+        run: python -m unittest discover -s tests -t . -v
       - name: Check feeds and rebuild the page
         run: python -m wateralerts --db wateralerts.db check --out site --page-url "https://gayathri202.github.io/water-alerts/"
       - uses: actions/upload-pages-artifact@v3

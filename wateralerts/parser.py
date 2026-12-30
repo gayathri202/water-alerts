@@ -306,7 +306,7 @@ def _window_in(text: str, published: datetime, default_day: Optional[_Tok] = Non
 def _day_only(title: str, text: str, published: datetime):
     """No clock times given ("a 10-hour disruption on Wednesday, December 23"):
     keep the day, mark the confidence "day" so the page says the time wasn't given."""
-    cut = r"(?:disrupt|shut\s?-?down|interrupt|suspen|cut|halt|hit)\w*"
+    cut = r"(?:disrupt|shut\s?-?down|interrupt|suspen|cut|halt|hit|affect)\w*"
     if not re.search(rf"(?:water|supply)[^.]{{0,40}}\b{cut}|\b{cut}[^.]{{0,25}}(?:water|supply)", title, re.I) \
             or re.search(r"\bbills?\b|tanker|motor|fine", title, re.I):
         return None, None, "low"
@@ -381,12 +381,12 @@ AREA_TRIGGERS = re.compile(
     rf"|areas (?:likely to be |to be )?affected (?:by the (?:disruption|interruption) )?(?:{_INC}|are)"
     r"|areas (?:likely to be )?affected(?: by the (?:disruption|interruption))?\s*:"
     rf"|areas {_INC}|disrupting supply in|supply (?:will be|would be) stopped in"
-    r"|supply (?:will|would) be (?:disrupted|stopped|halted|affected) in(?=\s+[A-Z][^.]*,[^.]*,)"
+    r"|supply (?:will|would) be (?:disrupted|stopped|halted|affected|interrupted) in(?=\s+[A-Z][^.]*,[^.]*,|\s+[A-Z][\w.' -]{1,40}(?:,\s*[A-Z][\w.' -]{1,40})*\s+and\s+[A-Z])"
     r"|following areas[^:.]*:|areas such as|localities such as|areas like"
     rf"|areas in the city and suburbs {_INC}|(?:several|many|some) areas,? {_INC}|localities,? {_INC}"
     rf"|areas where [^.,:]{{0,60}}? (?:{_INC}|are)|low[- ]pressure suppl(?:y|ies) will be (?:at|in)"
     # "... from 10 pm on June 25 in Shaikpet, Jubilee Hills, ..."
-    r"|(?:(?<=\bam )|(?<=\bpm )|(?<=noon )|(?<=\d ))in(?=\s+[A-Z][^.]*,[^.]*,))\s*",
+    r"|(?:(?<=\bam )|(?<=\bpm )|(?<=noon )|(?<=\d ))in(?=\s+[A-Z][^.]*,[^.]*,|\s+[A-Z][\w.' -]{1,40}(?:,\s*[A-Z][\w.' -]{1,40})*\s+and\s+[A-Z]))\s*",
     re.I,
 )
 _STOPWORDS = re.compile(
@@ -411,7 +411,9 @@ def _split_list(chunk: str) -> list[str]:
     parts = re.split(r",|;|\band\b|\n|\s&\s", chunk)
     out = []
     for p in parts:
-        p = re.sub(r"^[^\w(]+|[^\w)]+$", "", p.strip())
+        # "Balanagar due to maintenance works", "Begumpet until the works are completed"
+        p = re.sub(r"\s+(?:due to|owing to|until|till|has been|have been|for want of)\b.*$", "", p.strip(), flags=re.I)
+        p = re.sub(r"^[^\w(]+|[^\w)]+$", "", p)
         if p.count("(") > p.count(")"):
             p = p.replace("(", " ").strip()
         if p.count(")") > p.count("("):

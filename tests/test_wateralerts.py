@@ -269,12 +269,14 @@ class TestPage(unittest.TestCase):
     def test_recent_share_is_past_tense(self):
         r = self.run_page("2026-12-30T12:00:00+05:30", "gachibowli")
         self.assertTrue(r["recentButton"])
-        self.assertRegex(r["recentShare"], r"^Update: water supply was cut in .+ on Sun, 27 Dec\. It is over now\.")
+        self.assertRegex(r["recentShare"], r"^Update: a water cut in .+ was scheduled for Sun, 27 Dec, 8 AM to 2 PM")
+        self.assertIn("Scheduled window ended; restoration not confirmed.", r["recentShare"])
+        self.assertNotIn("over now", r["recentShare"])
         self.assertNotIn("store water", r["recentShare"].lower())
 
     def test_area_not_affected(self):
         r = self.run_page("2026-12-22T20:00:00+05:30", "kukatpally")
-        self.assertIn("No planned cuts for Kukatpally", r["mine"])
+        self.assertIn("No cuts for Kukatpally found in the notices so far", r["mine"])
 
     def test_js_fold_matches_python(self):
         r = self.run_page("2026-12-22T20:00:00+05:30", "")

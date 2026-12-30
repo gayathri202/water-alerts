@@ -105,6 +105,20 @@ button{font:inherit;color:inherit}
 .maphead{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:0 0 10px;color:var(--muted);font-size:.88rem}
 .dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px}
 .mapnote{color:var(--muted);font-size:.85rem;margin-top:8px}
+.partial{flex-basis:100%;background:var(--warn-bg);color:var(--warn);border:1px solid var(--warn-line);border-radius:12px;padding:8px 12px;font-weight:600}
+.fresh{margin:18px 0 0;border-radius:16px;padding:12px 14px;background:var(--card);box-shadow:var(--shadow);font-size:.9rem;color:var(--muted)}
+.fresh.stale{background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn)}
+.fresh.stale b{color:var(--warn)}
+.fresh a{color:inherit}
+.fresh summary{cursor:pointer;font-weight:600}
+.fresh ul{margin:8px 0 0;padding-left:18px}
+.fresh .bad{color:var(--warn);font-weight:700}
+.alert.unsure{background:var(--warn-bg);border-color:var(--warn-line)}
+.alert.unsure .check{background:var(--warn)}
+.alert.unsure h2{color:var(--warn)}
+.alert .near{margin-top:8px;font-size:.9rem;color:var(--muted)}
+.chip small{display:block;font-size:.72rem;opacity:.8;font-weight:400}
+.pick{margin-bottom:6px}
 .leaflet-popup-content{font:14px/1.45 "Plus Jakarta Sans",system-ui,sans-serif;margin:12px 14px}
 .leaflet-popup-content b{display:block;font-size:15px;margin-bottom:4px}
 .leaflet-popup-content .pw{margin:2px 0 8px;color:#55697d}
@@ -196,6 +210,7 @@ footer b{color:var(--ink)}
 </header>
 
 <main class="wrap">
+  <div id="fresh" class="fresh" hidden></div>
   <section id="mine" aria-live="polite"></section>
 
   <div class="tabs" id="tabs" role="tablist">
@@ -274,6 +289,15 @@ for (const p of DATA.places) for (const n of [p.name, ...p.aliases]) {
   const k = fold(n); if (k && !keyToPlace.has(k)) keyToPlace.set(k, p);
 }
 const withCuts = new Set(DATA.places_with_cuts);
+const CONTEXT = DATA.context || {};
+const placeChip = p => `<button class="chip" type="button" data-id="${p.id}">${esc(p.name)}${CONTEXT[p.id] ? `<small>with ${esc(CONTEXT[p.id].slice(0, 2).join(", "))}</small>` : ""}</button>`;
+// Enter picks an area only when the typed name is exact or only one area matches.
+function pickFor(q) {
+  const exact = keyToPlace.get(fold(q));
+  if (exact) return { place: exact };
+  const sug = suggestions(q);
+  return sug.length === 1 ? { place: sug[0] } : { choices: sug };
+}
 function suggestions(q) {
   const k = fold(q); if (k.length < 2) return [];
   const out = DATA.places.filter(p => [p.name, ...p.aliases].map(fold).some(x => x.startsWith(k) || x.includes(k)));
@@ -332,10 +356,11 @@ function shareText(e, placeName) {
   const lines = [];
   const day = dayFmt.format(new Date(e.start));
   if (endOf(e) < clockNow()) {
-    // A cut that is over: say what happened, in the past tense, so nobody stores water for nothing.
+    // A cut whose announced end time has passed. The page only knows the schedule,
+    // not whether water actually came back, so it never says it did.
     lines.push(e.status === "postponed"
       ? `Update: the water cut planned ${where} on ${day} was postponed.`
-      : `Update: water supply was cut ${where} on ${day}. It is over now.`);
+      : `Update: a water cut ${where} was scheduled for ${absWindow(e)}.\nScheduled window ended; restoration not confirmed.`);
     lines.push(`Notice: ${e.sources[0].url}`);
     if (DATA.page_url) lines.push(`Check ${DATA.page_url} for the next one.`);
     return lines.join("\n");
@@ -367,8 +392,8 @@ function card(e, i, now, place) {
   const past = end < now, live = s <= now && now < end, soon = !past && (s - now) < 36 * 36e5;
   let tag = "";
   if (e.status === "postponed") tag = '<span class="tag post">Postponed</span>';
-  else if (live) tag = '<span class="tag now">Water off now</span>';
-  else if (past) tag = '<span class="tag past">Done</span>';
+  else if (live) tag = '<span class="tag now">Scheduled now</span>';
+  else if (past) tag = '<span class="tag past">Window ended</span>';
   else if (soon) tag = '<span class="tag soon">Soon</span>';
   const keys = place ? new Set([place.name, ...place.aliases].map(fold)) : null;
   const hits = [], rest = [];
@@ -389,7 +414,7 @@ function card(e, i, now, place) {
       ${e.reason ? `<div class="meta">${esc(e.reason)}</div>` : ""}
       <div class="meta">Notice: ${src}</div>
       ${e.confidence === "low" ? '<div class="meta">The end time could not be read from the notice.</div>' : ""}
-      ${!e.areas.length ? "" : `<div class="tapnote">${past ? "This cut is over. Tap any area to share an update about it." : "Tap any area to send its alert on WhatsApp."}</div>`}
+      ${!e.areas.length ? "" : `<div class="tapnote">${past ? "Scheduled window ended; restoration not confirmed. Tap any area to share an update about it." : "Tap any area to send its alert on WhatsApp."}</div>`}
       <div class="areas" id="ar-${i}">${chips || '<span class="a">Areas not listed in the notice</span>'}</div>
       ${e.areas.length > 8 ? `<button class="more" type="button" data-more="${i}">Show all ${e.areas.length} areas</button>` : ""}
       <div class="actions">${waLink(e, nameFor(e, place), past ? "Share update" : "Share", past)}<button class="btn ghost" type="button" data-copy="${i}">Copy message</button></div>
@@ -408,6 +433,32 @@ function tank(frac, label) {
     <div class="fill"></div></div><div class="t">${label}</div></div>`;
 }
 
+// Colony names repeat across the city, so show what the notice lists next to it.
+function nearLine(e, place) {
+  const others = e.areas.filter(a => fold(a) !== fold(place.name)).slice(0, 3);
+  if (!others.length) return "";
+  return `<div class="near">The notice lists it with ${esc(others.join(", "))}${e.areas.length > 4 ? " and more" : ""}. Some colony names repeat across the city, so check this is your ${esc(place.name)}.</div>`;
+}
+const STALE_MIN = 60;
+const isStale = now => !DATA.demo_now && (now - new Date(DATA.generated)) > STALE_MIN * 6e4;
+const checkedAt = () => `${dayFmt.format(new Date(DATA.generated))}, ${clock(new Date(DATA.generated))}`;
+function renderFresh(now) {
+  const box = document.getElementById("fresh");
+  if (DATA.demo_now) { box.hidden = true; return; }
+  const stale = isStale(now);
+  const hs = DATA.health || [];
+  const bad = hs.filter(h => !h.ok);
+  const list = hs.map(h => `<li>${esc(h.name)}: ${h.ok ? "read" : '<span class="bad">could not be read</span>'}${h.last_ok ? `, last read cleanly ${esc(dayFmt.format(new Date(h.last_ok)))}, ${esc(clock(new Date(h.last_ok)))}` : ""}</li>`).join("");
+  const head = stale
+    ? `<b>This page may be out of date.</b> Its last successful check was ${esc(checkedAt())}, over an hour ago, so cuts announced since then may be missing. Check the water board's posts on <a href="https://x.com/HMWSSBOnline" target="_blank" rel="noopener">X</a> too.`
+    : bad.length
+      ? `<b>Some papers could not be read.</b> Cuts they announced may be missing.`
+      : `Last successful check: ${esc(checkedAt())}.${hs.length ? ` All ${hs.length} papers were read.` : ""}`;
+  box.className = "fresh" + (stale || bad.length ? " stale" : "");
+  box.innerHTML = head + (list ? `<details><summary>Sources checked</summary><ul>${list}</ul></details>` : "");
+  box.hidden = false;
+}
+
 function renderMine(now, place, upcoming) {
   const mine = document.getElementById("mine");
   if (!place) { mine.innerHTML = ""; return; }
@@ -421,23 +472,27 @@ function renderMine(now, place, upcoming) {
       : en ? `${clock(s)} to ${ymd(en) === ymd(s) ? clock(en) : dayLabel(en, now).toLowerCase() + " " + clock(en)}` : `from ${clock(s)}`;
     const off = s <= now && !dayOnly(next);
     const headline = off
-      ? `Water is off in ${esc(place.name)} until ${en ? esc(dayLabel(en, now).toLowerCase() + " " + clock(en)) : "the work ends"}.`
+      ? `Water is scheduled to be off in ${esc(place.name)} until ${en ? esc(dayLabel(en, now).toLowerCase() + " " + clock(en)) : "the work ends"}.`
       : `No water ${esc(dayLabel(s, now).toLowerCase())} in ${esc(place.name)}, ${esc(span)}. Store water ${ymd(s) === ymd(now) ? "now" : "tonight"}.`;
     const left = off ? (en ? en - now : 0) : s - now;
     const frac = off ? 0.1 : left / (36 * 36e5);
     mine.innerHTML = `<div class="alert">
       <div>
-        <div class="kicker"><span class="pulse"></span>${off ? "Happening now" : "Coming up in your area"}</div>
+        <div class="kicker"><span class="pulse"></span>${off ? "Scheduled now" : "Coming up in your area"}</div>
         <h2 class="banner">${headline}</h2>
         <div class="when">${esc(next.reason || "Planned water board work")}</div>
+        ${nearLine(next, place)}
         <div class="count">${count(left).map(([v, u]) => `<div><b>${v}</b><span>${u} ${off ? "left" : "to go"}</span></div>`).join("")}</div>
       </div>
       ${tank(frac, off ? "Off" : "Fill up")}
       <div class="actions">${waLink(next, place.name, "Warn your group on WhatsApp")}<button class="btn ghost" type="button" data-copy="${pIdx}">Copy message</button></div>
     </div>`;
+  } else if (!hits.length && isStale(now)) {
+    mine.innerHTML = `<div class="alert ok unsure"><div class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M12 7v6M12 16.5v.5"/></svg></div>
+      <div><h2>Can't confirm for ${esc(place.name)} right now.</h2><p>No cuts were found as of ${esc(checkedAt())}, but that check is over an hour old.</p></div></div>`;
   } else if (!hits.length) {
     mine.innerHTML = `<div class="alert ok"><div class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></div>
-      <div><h2>No planned cuts for ${esc(place.name)} in the notices so far.</h2><p>Check back, or keep this page on your home screen.</p></div></div>`;
+      <div><h2>No cuts for ${esc(place.name)} found in the notices so far.</h2><p>The board can announce cuts at short notice, so check back or keep this page on your home screen.</p></div></div>`;
   } else {
     const e = hits[0];
     mine.innerHTML = `<div class="alert ok"><div class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M12 7v6M12 16.5v.5"/></svg></div>
@@ -450,7 +505,8 @@ function render() {
   const place = placeById[store.get("water_area") || ""] || null;
   document.getElementById("updated").textContent = DATA.demo_now
     ? `Demo: this is how the page looked on ${dayFmt.format(new Date(DATA.demo_now))}, ${clock(new Date(DATA.demo_now))}.`
-    : `Last checked ${dayFmt.format(new Date(DATA.generated))}, ${clock(new Date(DATA.generated))}.`;
+    : `Last successful check ${checkedAt()}.`;
+  renderFresh(now);
   const input = document.getElementById("area");
   document.getElementById("reset").hidden = !place;
   if (place && document.activeElement !== input) input.value = place.name;
@@ -463,7 +519,7 @@ function render() {
     : upcoming;
   EVENTS = [];
   document.getElementById("upcoming").innerHTML =
-    mineFirst.map((e, i) => card(e, i, now, place)).join("") || '<p class="empty">No planned cuts announced right now.</p>';
+    mineFirst.map((e, i) => card(e, i, now, place)).join("") || `<p class="empty">No cuts found in the notices as of ${esc(checkedAt())}. That doesn't rule out a cut announced at short notice.</p>`;
   document.getElementById("recent").innerHTML =
     recent.map((e, i) => card(e, i + mineFirst.length, now, place)).join("") || '<p class="empty">None in the last 30 days.</p>';
   document.getElementById("n-up").textContent = upcoming.length;
@@ -478,7 +534,7 @@ function starterChips(upcoming, recent) {
   const e = upcoming.find(x => x.status === "scheduled") || recent[0];
   const ids = e ? e.area_ids.slice(0, 5) : [];
   hint.innerHTML = ids.length
-    ? `<div>${upcoming.length ? "In the next notice" : "In the latest notice"}:</div><div class="chips" style="margin-top:8px">${ids.map(id => `<button class="chip" type="button" data-id="${id}">${esc(placeById[id].name)}</button>`).join("")}</div>`
+    ? `<div>${upcoming.length ? "In the next notice" : "In the latest notice"}:</div><div class="chips" style="margin-top:8px">${ids.map(id => placeChip(placeById[id])).join("")}</div>`
     : "";
 }
 
@@ -542,6 +598,8 @@ function drawMap() {
   head.innerHTML = upcoming.length
     ? '<span><i class="dot" style="background:#e8871e"></i>Water cut coming</span><span><i class="dot" style="background:#3b82c4"></i>Postponed</span>'
     : '<span>No cuts are announced right now. The map shows cuts from the last 30 days.</span>';
+  const total = new Set(showing.flatMap(e => e.area_ids)).size;
+  head.insertAdjacentHTML("afterbegin", `<div class="partial">Partial map: ${byPlace.size} of ${total} areas in these notices have a position. The list is the main source.</div>`);
   const map = L.map("map", { scrollWheelZoom: false }).setView([17.40, 78.48], 10);
   L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
     maxZoom: 17, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
@@ -559,10 +617,8 @@ function drawMap() {
     pts.push([lat, lon]);
   }
   if (pts.length) map.fitBounds(pts, { padding: [30, 30], maxZoom: 13 });
-  const total = new Set(showing.flatMap(e => e.area_ids)).size;
-  const missing = total - byPlace.size;
   document.getElementById("mapnote").textContent =
-    `Dots are approximate area positions from OpenStreetMap. ${missing > 0 ? `${missing} of ${total} areas in these notices aren't on the map yet, so check the list too.` : ""}`;
+    "Dots are approximate area positions from OpenStreetMap. Colony names repeat across the city, so a dot can be in the wrong place.";
 }
 
 const dl = document.getElementById("places");
@@ -575,11 +631,18 @@ input.addEventListener("input", () => {
   if (!input.value) { render(); return; }
   const sug = suggestions(input.value);
   hint.innerHTML = sug.length
-    ? '<div class="chips">' + sug.map(p => `<button class="chip" type="button" data-id="${p.id}">${esc(p.name)}</button>`).join("") + "</div>"
+    ? '<div class="chips">' + sug.map(placeChip).join("") + "</div>"
     : "That name isn't in past notices yet. Try a nearby colony or the main area name.";
 });
 input.addEventListener("keydown", ev => {
-  if (ev.key === "Enter") { const p = keyToPlace.get(fold(input.value)) || suggestions(input.value)[0]; if (p) choose(p); }
+  if (ev.key !== "Enter") return;
+  if (ev.preventDefault) ev.preventDefault();
+  const r = pickFor(input.value);
+  if (r.place) { choose(r.place); return; }
+  const hint = document.getElementById("hint");
+  hint.innerHTML = r.choices.length
+    ? `<div class="pick">Several areas match "${esc(input.value)}". Pick yours:</div><div class="chips">${r.choices.map(placeChip).join("")}</div>`
+    : "That name isn't in past notices yet. Try a nearby colony or the main area name.";
 });
 document.getElementById("hint").addEventListener("click", ev => {
   const b = ev.target.closest ? ev.target.closest("[data-id]") : ev.target;
@@ -608,7 +671,7 @@ document.addEventListener("click", ev => {
 render();
 // Keep the countdown and labels current.
 setInterval(() => { if (document.activeElement !== input) render(); }, 60 * 1000);
-window.__water = { fold, suggestions, shareText, DATA };
+window.__water = { fold, suggestions, shareText, pickFor, DATA };
 }
 </script>
 </body>

@@ -13,6 +13,7 @@ fine because the watcher reads them every 30 minutes and keeps every item.
 
 from __future__ import annotations
 
+import time
 import urllib.request
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass
@@ -81,14 +82,27 @@ def fetch(url: str, timeout: int = 30) -> str:
         return r.read().decode("utf-8", errors="replace")
 
 
-def fetch_all(feeds=FEEDS) -> tuple[list[FeedItem], list[str]]:
-    """Fetch every feed. Returns (items deduplicated by URL, error messages)."""
+def fetch_all(feeds=FEEDS, fetcher=None, retry_wait: float = 15) -> tuple[list[FeedItem], list[dict]]:
+    """Fetch every feed, trying a failed one once more.
+
+    Returns (items deduplicated by URL, one health record per feed:
+    {"source", "url", "ok", "items", "error"}).
+    """
+    fetcher = fetcher or fetch
     items: dict[str, FeedItem] = {}
-    errors = []
+    health = []
     for source, url in feeds:
-        try:
-            for item in parse_feed(fetch(url), source):
-                items.setdefault(item.url, item)
-        except Exception as e:  # one bad feed must not stop the others
-            errors.append(f"{url}: {e}")
-    return list(items.values()), errors
+        rec = {"source": source, "url": url, "ok": False, "items": 0, "error": ""}
+        for attempt in range(2):
+            try:
+                got = parse_feed(fetcher(url), source)
+                rec.update(ok=True, items=len(got), error="")
+                for item in got:
+                    items.setdefault(item.url, item)
+                break
+            except Exception as e:  # one bad feed must not stop the others
+                rec["error"] = str(e)[:200]
+                if attempt == 0 and retry_wait:
+                    time.sleep(retry_wait)
+        health.append(rec)
+    return list(items.values()), health

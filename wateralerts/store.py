@@ -36,6 +36,14 @@ CREATE TABLE IF NOT EXISTS deliveries (
     sent_at TEXT NOT NULL,
     PRIMARY KEY (subscriber_id, event_id, kind)
 );
+CREATE TABLE IF NOT EXISTS feed_health (
+    url TEXT PRIMARY KEY,
+    source TEXT NOT NULL,
+    last_try TEXT NOT NULL,
+    last_ok TEXT,                -- last time the feed was read without error
+    items INTEGER NOT NULL,
+    error TEXT NOT NULL
+);
 """
 
 
@@ -62,6 +70,17 @@ class Store:
         for r in self.db.execute("SELECT * FROM items ORDER BY published"):
             yield dict(r) | {"published": datetime.fromisoformat(r["published"]),
                              "first_seen": datetime.fromisoformat(r["first_seen"])}
+
+    # feed health: when each feed was last read cleanly
+    def record_health(self, rec: dict, when: datetime):
+        old = self.db.execute("SELECT last_ok FROM feed_health WHERE url=?", (rec["url"],)).fetchone()
+        last_ok = when.isoformat() if rec["ok"] else (old["last_ok"] if old else None)
+        self.db.execute("INSERT OR REPLACE INTO feed_health VALUES (?,?,?,?,?,?)",
+                        (rec["url"], rec["source"], when.isoformat(), last_ok, rec["items"], rec["error"]))
+        self.db.commit()
+
+    def feed_health(self) -> list[dict]:
+        return [dict(r) for r in self.db.execute("SELECT * FROM feed_health ORDER BY source, url")]
 
     # subscribers (for a future push channel)
     def subscribe(self, sub_id: str, channel: str, address: str, area_id: str):

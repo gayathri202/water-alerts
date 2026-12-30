@@ -33,21 +33,30 @@ def load_events(store: Store):
     return build_events(notices, load_gazetteer())
 
 
-def cmd_check(args, store):
-    items, errors = fetch_all(FEEDS)
+def cmd_check(args, store, fetcher=None):
+    """Read every feed. Publish only when all of them were read; otherwise keep the
+    last good page (its age then shows a stale-data warning) and fail loudly."""
+    items, health = fetch_all(FEEDS, fetcher=fetcher, retry_wait=getattr(args, "retry_wait", 15))
     new = sum(store.add_item(i.url, i.source, i.title, i.published, i.body) for i in items)
-    for e in errors:
-        print("feed error:", e, file=sys.stderr)
-    print(f"{len(items)} items read, {new} new")
+    when = now_ist()
+    for rec in health:
+        store.record_health(rec, when)
+    failed = [r for r in health if not r["ok"]]
+    print(f"{len(items)} items read from {len(health) - len(failed)} of {len(health)} feeds, {new} new")
+    if failed:
+        for r in failed:
+            print(f"feed error: {r['url']}: {r['error']}", file=sys.stderr)
+        print("Not publishing: a feed could not be read, so cuts could be missing.", file=sys.stderr)
+        return 2
     cmd_build(args, store)
-    return 1 if errors and not items else 0
+    return 0
 
 
 def cmd_build(args, store):
     events = load_events(store)
     now = to_ist(datetime.fromisoformat(args.now)) if getattr(args, "now", None) else now_ist()
     path = build_site(events, load_gazetteer(), args.out, now=now, page_url=args.page_url or "",
-                      demo=bool(getattr(args, "now", None)))
+                      demo=bool(getattr(args, "now", None)), health=store.feed_health())
     print(f"page written: {path} ({len(events)} events)")
     return 0
 

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Made-up notices for tests. They are written in the style of real water board
+     notices but describe no real event, so they can live in the public repository. -->
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<channel>
+<title>Synthetic test feed</title>
+<item>
+  <title>Water supply to be disrupted in Gachibowli, Kondapur on January 12</title>
+  <link>https://example.org/test/planned-cut-jan-12</link>
+  <pubDate>Sun, 10 Jan 2027 18:00:00 +0530</pubDate>
+  <content:encoded><![CDATA[<p>Hyderabad: Drinking water supply will be disrupted from 6 am on Tuesday, January 12 to 6 am on Wednesday, January 13 due to pipeline repair works, HMWSSB officials said.</p>
+<p>Areas that will be affected include Gachibowli, Kondapur, Madhapur, Anand Nagar and Hafeezpet.</p>
+<p>Residents have been asked to store water and use it judiciously.</p>]]></content:encoded>
+</item>
+<item>
+  <title>Water supply disruption in Gachibowli, Kondapur postponed</title>
+  <link>https://example.org/test/postponed-jan-12</link>
+  <pubDate>Mon, 11 Jan 2027 17:00:00 +0530</pubDate>
+  <content:encoded><![CDATA[<p>Hyderabad: The water supply disruption scheduled from 6 am on January 12 in Gachibowli, Kondapur, Madhapur, Anand Nagar and Hafeezpet has been postponed, HMWSSB said. A new date will be announced.</p>]]></content:encoded>
+</item>
+<item>
+  <title>Water supply to be affected in Kukatpally on January 15</title>
+  <link>https://example.org/test/day-only-jan-15</link>
+  <pubDate>Tue, 12 Jan 2027 19:00:00 +0530</pubDate>
+  <content:encoded><![CDATA[<p>Hyderabad: Water supply will be disrupted on January 15 in Kukatpally, Moosapet and Balanagar due to maintenance works on the main pipeline, HMWSSB said. Timings will be shared later.</p>]]></content:encoded>
+</item>
+<item>
+  <title>Water supply interruption in Bowenpally from January 18</title>
+  <link>https://example.org/test/open-end-jan-18</link>
+  <pubDate>Fri, 15 Jan 2027 18:30:00 +0530</pubDate>
+  <content:encoded><![CDATA[<p>Hyderabad: Water supply will be interrupted from 10 am on January 18 in Bowenpally and Begumpet until the repair works are completed, HMWSSB officials said.</p>]]></content:encoded>
+</item>
+<item>
+  <title>HMWSSB to revise water bills for commercial users</title>
+  <link>https://example.org/test/water-bills</link>
+  <pubDate>Sat, 16 Jan 2027 12:00:00 +0530</pubDate>
+  <content:encoded><![CDATA[<p>Hyderabad: The water board will revise water bills for commercial connections from next month, officials said on Saturday.</p>]]></content:encoded>
+</item>
+</channel>
+</rss>
