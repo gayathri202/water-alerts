@@ -86,3 +86,9 @@ in a workflow cache, not in the repository.
 - Only Telangana Today is read today. If it misses a notice, the page does too.
 - Times are as the board announced them; supply often takes hours more to return.
 - Not an official HMWSSB service, and the page says so.
+
+## Licence
+
+The code is under the MIT licence (see `LICENSE`), © 2026 Gayathri Kolipaka.
+The shutdown notices are HMWSSB's and the articles belong to the newspapers;
+the page only shows the facts (date, time, areas) and links to each article.
