@@ -8,6 +8,7 @@ the areas it hits, and every notice that mentions it.
 from __future__ import annotations
 
 import hashlib
+import re
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta
 from typing import Optional
@@ -27,10 +28,18 @@ class Event:
     confidence: str = "high"
     area_ids: list[str] = field(default_factory=list)
     sources: list[dict] = field(default_factory=list)
+    duration: Optional[float] = None  # from a notice that gave only the day
 
     @property
     def hours(self) -> Optional[float]:
-        return (self.end - self.start).total_seconds() / 3600 if self.end else None
+        return (self.end - self.start).total_seconds() / 3600 if self.end else self.duration
+
+    @property
+    def ends(self) -> datetime:
+        """When the cut is over, for deciding what is upcoming."""
+        if self.end:
+            return self.end
+        return self.start + (timedelta(days=1) if self.confidence == "day" else timedelta(hours=6))
 
     @property
     def announced(self) -> datetime:
@@ -72,6 +81,12 @@ def _source(n: Notice) -> dict:
     return {"url": n.url, "title": n.title, "source": n.source, "published": n.published.isoformat()}
 
 
+def _url_key(url: str) -> str:
+    """Same article seen as https://www.x.com/a/ and https://x.com/a."""
+    u = re.sub(r"^https?://(www\.)?", "", url.split("?")[0].split("#")[0])
+    return u.rstrip("/").removesuffix("/amp")
+
+
 def build_events(notices: list[Notice], gazetteer: list[dict] | None = None) -> list[Event]:
     """Notices in any order -> events, oldest first."""
     from .areas import load_gazetteer
@@ -81,18 +96,22 @@ def build_events(notices: list[Notice], gazetteer: list[dict] | None = None) -> 
     events: list[Event] = []
     for n in sorted(notices, key=lambda n: n.published):
         if n.kind == "planned" and n.start is not None:
+            def same_slot(e):
+                if "day" in (e.confidence, n.confidence):
+                    return e.start.date() == n.start.date()  # one report gave only the day
+                return abs(e.start - n.start) <= timedelta(hours=3)
+
             same = next(
                 (e for e in events
-                 if abs(e.start - n.start) <= timedelta(hours=3)
-                 and (overlap(e.areas, n.areas) >= 0.4 or not n.areas or not e.areas)),
+                 if same_slot(e) and (overlap(e.areas, n.areas) >= 0.4 or not n.areas or not e.areas)),
                 None,
             )
             if same is None:
                 eid = hashlib.sha1(f"{n.start.isoformat()}|{n.url}".encode()).hexdigest()[:10]
                 events.append(Event(eid, n.start, n.end, list(n.areas), n.reason,
-                                    confidence=n.confidence, sources=[_source(n)]))
+                                    confidence=n.confidence, sources=[_source(n)], duration=n.duration))
             else:
-                if any(x["url"] == n.url for x in same.sources):
+                if any(_url_key(x["url"]) == _url_key(n.url) for x in same.sources):
                     continue  # same story seen twice (two feeds, or feed and page)
                 same.sources.append(_source(n))
                 # A later notice may list more areas or fix the end time.
@@ -101,12 +120,14 @@ def build_events(notices: list[Notice], gazetteer: list[dict] | None = None) -> 
                     if _ident(a, index) not in have:
                         same.areas.append(a)
                         have.add(_ident(a, index))
-                if same.end is None and n.end is not None:
+                if same.confidence == "day" and n.confidence != "day":
+                    same.start, same.end = n.start, n.end  # a later report gave the times
+                elif same.end is None and n.end is not None and n.confidence != "day":
                     same.end = n.end
                 if not same.reason:
                     same.reason = n.reason
-                if n.confidence == "high":
-                    same.confidence = "high"
+                if n.confidence == "high" or (same.confidence == "day" and n.confidence == "low"):
+                    same.confidence = n.confidence
                 if same.status == "postponed" and n.published > max(
                         datetime.fromisoformat(s["published"]) for s in same.sources[:-1]):
                     same.status = "scheduled"  # re-announced for the same slot

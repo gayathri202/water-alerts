@@ -5,7 +5,7 @@
   "aliases": [
    "Adarshnagar"
   ],
-  "seen": 10
+  "seen": 11
  },
  {
   "id": "addagutta",
@@ -37,7 +37,7 @@
   "aliases": [
    "Ahmednagar"
   ],
-  "seen": 2
+  "seen": 3
  },
  {
   "id": "ahmed-nagar-in-golconda-zone",
@@ -87,7 +87,7 @@
   "aliases": [
    "Allahbanda"
   ],
-  "seen": 14
+  "seen": 16
  },
  {
   "id": "almasguda",
@@ -127,13 +127,13 @@
   "aliases": [
    "Anandnagar"
   ],
-  "seen": 5
+  "seen": 7
  },
  {
   "id": "anna-nagar",
   "name": "Anna Nagar",
   "aliases": [],
-  "seen": 1
+  "seen": 2
  },
  {
   "id": "aoc-railway-colony",
@@ -151,13 +151,13 @@
   "id": "arogya-nagar",
   "name": "Arogya Nagar",
   "aliases": [],
-  "seen": 1
+  "seen": 2
  },
  {
   "id": "ashayya-nagar",
   "name": "Ashayya Nagar",
   "aliases": [],
-  "seen": 1
+  "seen": 2
  },
  {
   "id": "ashok-colony",
@@ -179,7 +179,7 @@
   "aliases": [
    "Asifnagar"
   ],
-  "seen": 7
+  "seen": 8
  },
  {
   "id": "asmangadh",
@@ -191,13 +191,13 @@
   "id": "assembly",
   "name": "Assembly",
   "aliases": [],
-  "seen": 4
+  "seen": 5
  },
  {
   "id": "attapur",
   "name": "Attapur",
   "aliases": [],
-  "seen": 8
+  "seen": 10
  },
  {
   "id": "autonagar",
@@ -205,7 +205,7 @@
   "aliases": [
    "Auto Nagar"
   ],
-  "seen": 19
+  "seen": 21
  },
  {
   "id": "ayyappa-society",
@@ -217,7 +217,7 @@
   "id": "azam-nagar",
   "name": "Azam Nagar",
   "aliases": [],
-  "seen": 1
+  "seen": 2
  },
  {
   "id": "babanagar",
@@ -291,7 +291,7 @@
   "id": "bandlaguda",
   "name": "Bandlaguda",
   "aliases": [],
-  "seen": 13
+  "seen": 15
  },
  {
   "id": "bandlaguda-bhojagutta",
@@ -309,7 +309,7 @@
   "id": "banjara-nagar",
   "name": "Banjara Nagar",
   "aliases": [],
-  "seen": 1
+  "seen": 2
  },
  {
   "id": "bansilalpet",
@@ -423,7 +423,7 @@
   "aliases": [
    "Bhojgutta"
   ],
-  "seen": 13
+  "seen": 15
  },
  {
   "id": "bholakpur",
@@ -441,7 +441,7 @@
   "id": "bjr-nagar",
   "name": "BJR Nagar",
   "aliases": [],
-  "seen": 2
+  "seen": 3
  },
  {
   "id": "bn-reddy-nagar",
@@ -455,7 +455,7 @@
   "id": "boduppal",
   "name": "Boduppal",
   "aliases": [],
-  "seen": 12
+  "seen": 14
  },
  {
   "id": "bogulakunta",
@@ -513,7 +513,7 @@
   "id": "brahma-shankar-nagar",
   "name": "Brahma Shankar Nagar",
   "aliases": [],
-  "seen": 1
+  "seen": 2
  },
  {
   "id": "bs-makta",
@@ -609,7 +609,7 @@
   "id": "chengicherla",
   "name": "Chengicherla",
   "aliases": [],
-  "seen": 9
+  "seen": 11
  },
  {
   "id": "chilkalguda",
@@ -710,6 +710,12 @@
   "seen": 3
  },
  {
+  "id": "dnm-colony",
+  "name": "DNM Colony",
+  "aliases": [],
+  "seen": 1
+ },
+ {
   "id": "domalguda",
   "name": "Domalguda",
   "aliases": [],
@@ -745,7 +751,7 @@
   "aliases": [
    "Durganagar"
   ],
-  "seen": 11
+  "seen": 13
  },
  {
   "id": "elugutta",
@@ -825,7 +831,7 @@
   "id": "gachibowli",
   "name": "Gachibowli",
   "aliases": [],
-  "seen": 12
+  "seen": 14
  },
  {
   "id": "gajularamaram",
@@ -843,10 +849,11 @@
   "id": "gandhamguda",
   "name": "Gandhamguda",
   "aliases": [
+   "Gandanguda",
    "Gandham Guda",
    "Gandhanguda"
   ],
-  "seen": 12
+  "seen": 14
  },
  {
   "id": "gandhi-nagar",
@@ -872,7 +879,7 @@
   "id": "ganga-nagar",
   "name": "Ganga Nagar",
   "aliases": [],
-  "seen": 1
+  "seen": 2
  },
  {
   "id": "gangaram",
@@ -910,9 +917,10 @@
   "id": "godeki-khabar",
   "name": "Godeki Khabar",
   "aliases": [
-   "Ghode-ki-Khabar"
+   "Ghode-ki-Khabar",
+   "Gode Ki Khabar"
   ],
-  "seen": 4
+  "seen": 5
  },
  {
   "id": "gokul-plots",
@@ -930,7 +938,7 @@
   "id": "golden-heights",
   "name": "Golden Heights",
   "aliases": [],
-  "seen": 10
+  "seen": 12
  },
  {
   "id": "goods-shed-road",
@@ -954,7 +962,7 @@
   "id": "gunfoundry",
   "name": "Gunfoundry",
   "aliases": [],
-  "seen": 4
+  "seen": 5
  },
  {
   "id": "gunrock",
@@ -1040,7 +1048,7 @@
   "id": "hf-nagar",
   "name": "HF Nagar",
   "aliases": [],
-  "seen": 1
+  "seen": 2
  },
  {
   "id": "hig",
@@ -1052,7 +1060,7 @@
   "id": "hindi-nagar",
   "name": "Hindi Nagar",
   "aliases": [],
-  "seen": 4
+  "seen": 5
  },
  {
   "id": "hmt-nagar",
@@ -1143,8 +1151,10 @@
  {
   "id": "jai-bhim-nagar",
   "name": "Jai Bhim Nagar",
-  "aliases": [],
-  "seen": 2
+  "aliases": [
+   "Jai Bheem Nagar"
+  ],
+  "seen": 3
  },
  {
   "id": "jalpally",
@@ -1194,7 +1204,7 @@
   "id": "jubilee-hills",
   "name": "Jubilee Hills",
   "aliases": [],
-  "seen": 17
+  "seen": 19
  },
  {
   "id": "jyothi-nagar",
@@ -1297,7 +1307,7 @@
   "id": "kismatpur",
   "name": "Kismatpur",
   "aliases": [],
-  "seen": 11
+  "seen": 13
  },
  {
   "id": "kokapet",
@@ -1336,7 +1346,7 @@
   "id": "lakshmi-nagar",
   "name": "Lakshmi Nagar",
   "aliases": [],
-  "seen": 2
+  "seen": 3
  },
  {
   "id": "lalaguda",
@@ -1400,19 +1410,19 @@
   "id": "madhapur",
   "name": "Madhapur",
   "aliases": [],
-  "seen": 18
+  "seen": 20
  },
  {
   "id": "madhuban",
   "name": "Madhuban",
   "aliases": [],
-  "seen": 12
+  "seen": 14
  },
  {
   "id": "madhura-nagar",
   "name": "Madhura Nagar",
   "aliases": [],
-  "seen": 1
+  "seen": 2
  },
  {
   "id": "madinaguda",
@@ -1457,7 +1467,7 @@
   "id": "maitri-nagar",
   "name": "Maitri Nagar",
   "aliases": [],
-  "seen": 2
+  "seen": 3
  },
  {
   "id": "malaysian-township",
@@ -1481,7 +1491,7 @@
   "id": "mallepally",
   "name": "Mallepally",
   "aliases": [],
-  "seen": 5
+  "seen": 6
  },
  {
   "id": "mallikarjuna-nagar",
@@ -1542,8 +1552,10 @@
  {
   "id": "medipalli",
   "name": "Medipalli",
-  "aliases": [],
-  "seen": 5
+  "aliases": [
+   "Medipally"
+  ],
+  "seen": 7
  },
  {
   "id": "meerpet",
@@ -1641,7 +1653,7 @@
    "Moula-Ali",
    "Moulali"
   ],
-  "seen": 8
+  "seen": 10
  },
  {
   "id": "ms-makta",
@@ -1691,19 +1703,19 @@
   "id": "nampally",
   "name": "Nampally",
   "aliases": [],
-  "seen": 4
+  "seen": 5
  },
  {
   "id": "nampally-south-central-railway",
   "name": "Nampally South Central Railway",
   "aliases": [],
-  "seen": 3
+  "seen": 4
  },
  {
   "id": "nandu-nagar",
   "name": "Nandu Nagar",
   "aliases": [],
-  "seen": 1
+  "seen": 2
  },
  {
   "id": "narayanguda",
@@ -1735,7 +1747,7 @@
   "id": "navodaya-nagar",
   "name": "Navodaya Nagar",
   "aliases": [],
-  "seen": 1
+  "seen": 2
  },
  {
   "id": "neemkar-nagar",
@@ -1753,7 +1765,7 @@
   "id": "new-mla-quarters",
   "name": "New MLA Quarters",
   "aliases": [],
-  "seen": 4
+  "seen": 5
  },
  {
   "id": "nims",
@@ -1785,13 +1797,13 @@
   "aliases": [
    "NRR Puram Site 1"
   ],
-  "seen": 2
+  "seen": 4
  },
  {
   "id": "nscb-nagar",
   "name": "NSCB Nagar",
   "aliases": [],
-  "seen": 1
+  "seen": 2
  },
  {
   "id": "ntr-nagar",
@@ -1813,13 +1825,13 @@
    "No 9",
    "No. 9"
   ],
-  "seen": 5
+  "seen": 7
  },
  {
   "id": "old-mallepally",
   "name": "Old Mallepally",
   "aliases": [],
-  "seen": 4
+  "seen": 5
  },
  {
   "id": "old-peerzadiguda",
@@ -1831,7 +1843,7 @@
   "id": "om-nagar",
   "name": "Om Nagar",
   "aliases": [],
-  "seen": 1
+  "seen": 2
  },
  {
   "id": "padmarao-nagar",
@@ -1873,7 +1885,7 @@
   "id": "pdp",
   "name": "PDP",
   "aliases": [],
-  "seen": 7
+  "seen": 9
  },
  {
   "id": "pedda-amberpet",
@@ -1885,7 +1897,7 @@
   "id": "peddamma-nagar",
   "name": "Peddamma Nagar",
   "aliases": [],
-  "seen": 1
+  "seen": 2
  },
  {
   "id": "peerzadiguda",
@@ -1893,13 +1905,13 @@
   "aliases": [
    "Peerjadiguda"
   ],
-  "seen": 10
+  "seen": 12
  },
  {
   "id": "pocharam",
   "name": "Pocharam",
   "aliases": [],
-  "seen": 6
+  "seen": 8
  },
  {
   "id": "prabhakar-reddy-nagar",
@@ -1911,7 +1923,7 @@
   "id": "prabhat-nagar",
   "name": "Prabhat Nagar",
   "aliases": [],
-  "seen": 1
+  "seen": 2
  },
  {
   "id": "pragathi-nagar",
@@ -1948,7 +1960,7 @@
   "aliases": [
    "Prashasannagar"
   ],
-  "seen": 16
+  "seen": 18
  },
  {
   "id": "prashasan-nagar-partial",
@@ -1960,7 +1972,7 @@
   "id": "pratibha-nagar",
   "name": "Pratibha Nagar",
   "aliases": [],
-  "seen": 1
+  "seen": 2
  },
  {
   "id": "prem-nagar",
@@ -1998,13 +2010,13 @@
   "id": "rahmat-nagar",
   "name": "Rahmat Nagar",
   "aliases": [],
-  "seen": 1
+  "seen": 2
  },
  {
   "id": "rahmat-nagar-high-level",
   "name": "Rahmat Nagar High Level",
   "aliases": [],
-  "seen": 1
+  "seen": 2
  },
  {
   "id": "rail-vihar",
@@ -2022,7 +2034,7 @@
   "id": "raj-nagar",
   "name": "Raj Nagar",
   "aliases": [],
-  "seen": 1
+  "seen": 2
  },
  {
   "id": "rajendranagar",
@@ -2034,7 +2046,7 @@
   "id": "rajiv-gandhi-nagar",
   "name": "Rajiv Gandhi Nagar",
   "aliases": [],
-  "seen": 2
+  "seen": 3
  },
  {
   "id": "ramanthapur",
@@ -2071,7 +2083,7 @@
   "id": "red-hills",
   "name": "Red Hills",
   "aliases": [],
-  "seen": 4
+  "seen": 5
  },
  {
   "id": "reddy-s-labs",
@@ -2109,13 +2121,13 @@
   "aliases": [
    "Saheb Nagar"
   ],
-  "seen": 12
+  "seen": 14
  },
  {
   "id": "saibaba-nagar",
   "name": "Saibaba Nagar",
   "aliases": [],
-  "seen": 3
+  "seen": 4
  },
  {
   "id": "saidabad",
@@ -2158,6 +2170,12 @@
   "seen": 1
  },
  {
+  "id": "sanjay-nagar",
+  "name": "Sanjay Nagar",
+  "aliases": [],
+  "seen": 2
+ },
+ {
   "id": "santosh-nagar",
   "name": "Santosh Nagar",
   "aliases": [
@@ -2169,7 +2187,13 @@
   "id": "santoshgiri",
   "name": "Santoshgiri",
   "aliases": [],
-  "seen": 1
+  "seen": 2
+ },
+ {
+  "id": "sarathi-society",
+  "name": "Sarathi Society",
+  "aliases": [],
+  "seen": 2
  },
  {
   "id": "sardar-patel-nagar",
@@ -2203,13 +2227,13 @@
   "id": "sc-bose-nagar",
   "name": "SC Bose Nagar",
   "aliases": [],
-  "seen": 1
+  "seen": 2
  },
  {
   "id": "sc-st-bc-colony",
   "name": "SC/ST/BC Colony",
   "aliases": [],
-  "seen": 1
+  "seen": 2
  },
  {
   "id": "scr",
@@ -2221,7 +2245,7 @@
   "id": "secretariat",
   "name": "Secretariat",
   "aliases": [],
-  "seen": 4
+  "seen": 5
  },
  {
   "id": "secunderabad-cantonment",
@@ -2260,7 +2284,7 @@
   "id": "shamshabad",
   "name": "Shamshabad",
   "aliases": [],
-  "seen": 13
+  "seen": 15
  },
  {
   "id": "shapur",
@@ -2294,7 +2318,7 @@
   "aliases": [
    "Sastripuram"
   ],
-  "seen": 16
+  "seen": 18
  },
  {
   "id": "shiva-ganga-colony",
@@ -2321,12 +2345,6 @@
   "seen": 1
  },
  {
-  "id": "similarly",
-  "name": "Similarly",
-  "aliases": [],
-  "seen": 1
- },
- {
   "id": "sitaphalmandi",
   "name": "Sitaphalmandi",
   "aliases": [
@@ -2341,7 +2359,7 @@
    "Seetarambagh",
    "Seetharambagh"
   ],
-  "seen": 4
+  "seen": 5
  },
  {
   "id": "snehapuri",
@@ -2412,6 +2430,12 @@
   "seen": 1
  },
  {
+  "id": "sriram-nagar",
+  "name": "Sriram Nagar",
+  "aliases": [],
+  "seen": 2
+ },
+ {
   "id": "srisri-nagar",
   "name": "Srisri Nagar",
   "aliases": [],
@@ -2421,7 +2445,7 @@
   "id": "srt-nagar",
   "name": "SRT Nagar",
   "aliases": [],
-  "seen": 1
+  "seen": 2
  },
  {
   "id": "suchitra",
@@ -2436,7 +2460,7 @@
    "Sulemanagar",
    "Sulemannagar"
   ],
-  "seen": 13
+  "seen": 15
  },
  {
   "id": "suprabhat-nagar",
@@ -2454,19 +2478,21 @@
   "id": "suraram-colony",
   "name": "Suraram Colony",
   "aliases": [],
-  "seen": 2
+  "seen": 3
  },
  {
   "id": "suraram-village",
   "name": "Suraram Village",
-  "aliases": [],
-  "seen": 2
+  "aliases": [
+   "Suraram village"
+  ],
+  "seen": 3
  },
  {
   "id": "swaraj-nagar",
   "name": "Swaraj Nagar",
   "aliases": [],
-  "seen": 1
+  "seen": 2
  },
  {
   "id": "tarnaka",
@@ -2488,7 +2514,7 @@
    "Tatti Khana",
    "Thattikhana"
   ],
-  "seen": 14
+  "seen": 16
  },
  {
   "id": "tellapur",
@@ -2500,7 +2526,7 @@
   "id": "telugu-thalli-nagar",
   "name": "Telugu Thalli Nagar",
   "aliases": [],
-  "seen": 2
+  "seen": 3
  },
  {
   "id": "thumkunta",
@@ -2529,12 +2555,6 @@
  {
   "id": "tukkuguda",
   "name": "Tukkuguda",
-  "aliases": [],
-  "seen": 2
- },
- {
-  "id": "under-transmission-line",
-  "name": "under transmission line",
   "aliases": [],
   "seen": 2
  },
@@ -2568,7 +2588,7 @@
   "id": "vaishnavi-nagar",
   "name": "Vaishnavi Nagar",
   "aliases": [],
-  "seen": 2
+  "seen": 3
  },
  {
   "id": "vajpainagar",
@@ -2605,8 +2625,10 @@
  {
   "id": "vema-reddy-nagar",
   "name": "Vema Reddy Nagar",
-  "aliases": [],
-  "seen": 2
+  "aliases": [
+   "Vemareddy Nagar"
+  ],
+  "seen": 3
  },
  {
   "id": "vengal-rao-nagar",
@@ -2658,7 +2680,7 @@
   "id": "vijayanagar-colony",
   "name": "Vijayanagar Colony",
   "aliases": [],
-  "seen": 4
+  "seen": 5
  },
  {
   "id": "vinay-nagar",
@@ -2674,19 +2696,19 @@
   "aliases": [
    "Vinayaknagar"
   ],
-  "seen": 6
+  "seen": 9
  },
  {
   "id": "vinayak-rao-nagar",
   "name": "Vinayak Rao Nagar",
   "aliases": [],
-  "seen": 1
+  "seen": 2
  },
  {
   "id": "vishwakarma-colony",
   "name": "Vishwakarma Colony",
   "aliases": [],
-  "seen": 2
+  "seen": 3
  },
  {
   "id": "vivekanandanagar",
@@ -2703,10 +2725,10 @@
   "seen": 1
  },
  {
-  "id": "while-sanjay-nagar",
-  "name": "while Sanjay Nagar",
+  "id": "weaker-colony-in-site-3",
+  "name": "Weaker Colony in Site 3",
   "aliases": [],
-  "seen": 1
+  "seen": 2
  },
  {
   "id": "yadav-basti",

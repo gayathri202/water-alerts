@@ -23,7 +23,7 @@ from .events import build_events
 from .notify import ConsoleNotifier, OutboxNotifier, send_due, window_text
 from .parser import parse_item
 from .site import build_site
-from .sources import FEEDS, fetch_all, parse_feed
+from .sources import FEEDS, SOURCE_NAMES, fetch_all, parse_feed
 from .store import Store
 from .timeutil import now_ist, to_ist
 
@@ -61,7 +61,9 @@ def cmd_import(args, store):
                 pub = datetime.fromisoformat(a["published"])
                 n += store.add_item(a["url"], a["source"], a["title"], pub, a["text"], seen=pub)
         else:
-            for i in parse_feed(text, args.source):
+            prefix = Path(p).name.split("_")[0]  # siasat_hmwssb_feed_... -> siasat
+            source = prefix if prefix in SOURCE_NAMES else args.source
+            for i in parse_feed(text, source):
                 n += store.add_item(i.url, i.source, i.title, i.published, i.body, seen=i.published)
     print(f"{n} new items stored")
     return 0

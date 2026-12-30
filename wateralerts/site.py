@@ -12,6 +12,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 from .events import Event
+from .sources import SOURCE_NAMES
 from .timeutil import now_ist
 
 TEMPLATE = Path(__file__).resolve().parent / "page.html"
@@ -22,18 +23,25 @@ def page_data(events: list[Event], gazetteer: list[dict], now: datetime | None =
     now = now or now_ist()
     cutoff = now - timedelta(days=keep_days)
     # Only what was known at `now` (matters when building a demo for a past date).
-    keep = [e for e in events if (e.end or e.start) >= cutoff and e.announced <= now]
+    keep = [e for e in events if e.ends >= cutoff and e.announced <= now]
     used = {i for e in keep for i in e.area_ids}
     places = [{"id": g["id"], "name": g["name"], "aliases": g.get("aliases", [])}
               for g in gazetteer]
     return {
         "generated": now.isoformat(),
         "page_url": page_url,
-        "events": [e.to_dict() for e in sorted(keep, key=lambda e: e.start)],
+        "events": [_known(e.to_dict(), now) for e in sorted(keep, key=lambda e: e.start)],
         "places": places,
         "places_with_cuts": sorted(used),
         "demo_now": now.isoformat() if demo else None,
+        "source_names": SOURCE_NAMES,
     }
+
+
+def _known(d: dict, now: datetime) -> dict:
+    """Drop reports published after `now` (only matters for a demo of a past date)."""
+    d["sources"] = [s for s in d["sources"] if datetime.fromisoformat(s["published"]) <= now] or d["sources"][:1]
+    return d
 
 
 def render(data: dict) -> str:

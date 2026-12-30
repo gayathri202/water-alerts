@@ -23,7 +23,7 @@ python -m wateralerts build --out site-demo --now 2026-12-22T20:00   # a demo pa
 python -m wateralerts run                  # check every 30 minutes
 ```
 
-Tests (20, against real past notices; the page tests need Node):
+Tests (23, against real past notices; the page tests need Node):
 
 ```
 python -m unittest discover -s tests -t .
@@ -38,12 +38,19 @@ to work with history locally.
 
 Checked on 30 Dec 2026:
 
-| Source | What it gives | Can a program read it? |
+| Source | What it gives | Read by the watcher? |
 |---|---|---|
 | HMWSSB on X (@HMWSSBOnline) | First place notices appear | No: X needs a paid API to read |
 | hyderabadwater.gov.in | No notice list found; the site refused automated visits | No |
-| Telangana Today tag feeds (`/tag/hmwssb/feed`, `/tag/hyderabad-water-supply/feed`, `/tag/drinking-water-supply/feed`) | Full press-release text, usually the same afternoon, back to 2020 | Yes, this is what the watcher reads |
-| Siasat, The Hans India, The Hindu, Deccan Chronicle | Same notices, rewritten | Not wired in yet; add a feed to `FEEDS` in `wateralerts/sources.py` |
+| Telangana Today (`/tag/hmwssb`, `/tag/hyderabad-water-supply`, `/tag/drinking-water-supply` feeds) | Full press-release text, usually the same afternoon, back to 2020 | Yes |
+| Siasat (`/tag/hmwssb/feed`, `/news/hyderabad/feed`) | Full text; caught the 27 Dec 2026 Borabanda cut that Telangana Today missed | Yes |
+| The Hans India (Hyderabad feed) | Full text, but the feed holds about a day | Yes |
+| The New Indian Express (Hyderabad feed) | Full text, about five days | Yes |
+| The Hindu, Deccan Chronicle | Feeds carry only a summary; article pages refused automated reading | No |
+
+When several papers report the same cut, the page shows it once and links
+every report. Some reports give only the day ("a 10-hour disruption on
+Wednesday"); the page says the times weren't given until another report has them.
 
 Notices usually come 1 to 3 days ahead, but some come the same day (a 2 Jan
 2026 repair was announced at noon for 1 PM). The board sometimes postpones a

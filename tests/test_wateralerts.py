@@ -35,7 +35,8 @@ def ist(s):
 def load_all():
     items = {}
     for f in sorted(glob.glob(str(FIX / "*.xml"))):
-        for it in parse_feed(Path(f).read_text(encoding="utf-8"), "telanganatoday"):
+        source = Path(f).name.split("_")[0]  # e.g. siasat_hmwssb_feed_... -> siasat
+        for it in parse_feed(Path(f).read_text(encoding="utf-8"), source):
             items.setdefault(it.url, it)
     notices = [parse_item(i.url, i.title, i.body, i.published, i.source) for i in items.values()]
     for a in json.loads((FIX / "articles.json").read_text(encoding="utf-8")):
@@ -49,6 +50,20 @@ BY_URL = {n.url: n for n in NOTICES}
 
 def by_slug(slug):
     return next(n for u, n in BY_URL.items() if u.rstrip("/").endswith(slug))
+
+
+class TestOtherPapers(unittest.TestCase):
+    def test_siasat_day_only(self):
+        n = by_slug("parts-of-hyderabad-face-10-hr-water-supply-disruption-on-dec-23-3605651")
+        self.assertEqual(n.kind, "planned")
+        self.assertEqual(n.confidence, "day")
+        self.assertEqual(n.start.date(), ist("2026-12-23T00:00").date())
+        self.assertEqual(n.hours, 10)
+        self.assertEqual(len(n.areas), 30)
+
+    def test_siasat_full_window(self):
+        n = by_slug("hyderabad-water-supply-to-be-disrupted-for-24-hours-on-weekend-3582365")
+        self.assertEqual((n.start, n.end), (ist("2026-11-21T21:00"), ist("2026-11-22T21:00")))
 
 
 class TestFeeds(unittest.TestCase):
@@ -164,9 +179,18 @@ class TestEvents(unittest.TestCase):
     def test_two_reports_one_event(self):
         ev = self.find("2026-12-23T10:00")
         self.assertEqual(len(ev), 1)
-        self.assertEqual(len(ev[0].sources), 2)
+        # Two Telangana Today stories, Siasat's (which gives only the day) and The Hans India's.
+        self.assertEqual(sorted(x["source"] for x in ev[0].sources),
+                         ["siasat", "telanganatoday", "telanganatoday", "thehansindia"])
+        self.assertEqual(ev[0].confidence, "high")
+        self.assertEqual(ev[0].end, ist("2026-12-23T20:00"))
         self.assertIn("gachibowli", ev[0].area_ids)
         self.assertIn("tattikhana", ev[0].area_ids)  # notices spell it Tattikhana and Thattikhana
+
+    def test_same_article_two_addresses(self):
+        ev = self.find("2026-12-27T08:00")
+        self.assertEqual(len(ev), 1)
+        self.assertEqual(len(ev[0].sources), 1)  # siasat.com/... and www.siasat.com/.../
 
     def test_postponed(self):
         ev = self.find("2026-12-16T10:00")
@@ -196,6 +220,14 @@ class TestAlerts(unittest.TestCase):
         self.sent.add(("a", self.event.id, "heads_up"))
         self.event.status = "postponed"
         self.assertEqual(self.due("2026-12-22T21:00"), [("a", "postponed")])
+
+    def test_day_only_wording(self):
+        from wateralerts.events import Event
+        from wateralerts.notify import window_text
+        e = Event("x", ist("2026-12-23T00:00"), None, ["Gachibowli"], "", confidence="day", duration=10,
+                  sources=[{"url": "u", "title": "t", "source": "siasat", "published": "2026-12-21T20:08:00+05:30"}])
+        self.assertEqual(window_text(e), "Wed 23 Dec for 10 hours, times not given yet")
+        self.assertEqual(e.ends, ist("2026-12-24T00:00"))
 
     def test_share_text(self):
         t = share_text(self.event, "Gachibowli")

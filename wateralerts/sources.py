@@ -5,9 +5,10 @@ X can't be read without a paid API, and the board's website
 (hyderabadwater.gov.in) has no machine-readable notice list, so the watcher
 reads the newspapers' RSS feeds, which carry the full press-release text.
 
-Telangana Today's tag feeds were checked on 30 Dec 2026: each returns full
-article text (content:encoded) going back months, and they carried every
-December 2026 shutdown notice. Add more feeds to FEEDS once checked.
+Telangana Today's tag feeds carry full article text going back months.
+Siasat, The Hans India and The New Indian Express feeds were added on
+30 Dec 2026; the Hans and NIE feeds hold only a day or a few days, which is
+fine because the watcher reads them every 30 minutes and keeps every item.
 """
 
 from __future__ import annotations
@@ -21,11 +22,25 @@ from email.utils import parsedate_to_datetime
 from .timeutil import IST
 
 FEEDS = [
-    # (source name, feed URL)
+    # (source name, feed URL). All checked on 30 Dec 2026: each gives the full
+    # article text in the feed, so no article page has to be fetched.
     ("telanganatoday", "https://telanganatoday.com/tag/hmwssb/feed"),
     ("telanganatoday", "https://telanganatoday.com/tag/hyderabad-water-supply/feed"),
     ("telanganatoday", "https://telanganatoday.com/tag/drinking-water-supply/feed"),
+    ("siasat", "https://www.siasat.com/tag/hmwssb/feed/"),          # about 2 months of HMWSSB stories
+    ("siasat", "https://www.siasat.com/news/hyderabad/feed/"),      # all Hyderabad news, about 2 days
+    ("thehansindia", "https://www.thehansindia.com/category/news/cities/hyderabad/google_feeds.xml"),  # about 1 day
+    ("newindianexpress", "https://www.newindianexpress.com/cities/hyderabad/rssfeed/?id=182&getXmlFeed=true"),  # about 5 days
 ]
+# Not used: The Hindu's and Deccan Chronicle's feeds carry only a summary, and
+# their article pages refused automated reading when checked.
+
+SOURCE_NAMES = {
+    "telanganatoday": "Telangana Today",
+    "siasat": "Siasat",
+    "thehansindia": "The Hans India",
+    "newindianexpress": "The New Indian Express",
+}
 
 USER_AGENT = "Mozilla/5.0 (compatible; HyderabadWaterAlerts/0.1)"
 

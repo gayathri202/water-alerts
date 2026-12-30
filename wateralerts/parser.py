@@ -84,7 +84,8 @@ class Notice:
     areas: list[str] = field(default_factory=list)
     areas_text: str = ""
     reason: str = ""
-    confidence: str = "low"  # "high" when a full window was read, else "low"
+    confidence: str = "low"  # "high": full window read; "day": only the day was given; "low": unsure
+    duration: Optional[float] = None  # hours, when the notice says "10-hour" but gives no times
     text: str = ""
 
     def to_dict(self) -> dict:
@@ -104,7 +105,7 @@ class Notice:
     def hours(self) -> Optional[float]:
         if self.start and self.end:
             return (self.end - self.start).total_seconds() / 3600
-        return None
+        return self.duration
 
 
 # --- Text cleanup -----------------------------------------------------------
@@ -118,7 +119,8 @@ def clean_text(raw: str) -> str:
     t = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", t)  # markdown links
     t = t.replace("**", "")
     # Drop the feed's boilerplate tail.
-    t = re.split(r"Now you can get handpicked stories|Join Our Whatsapp|Follow Us :", t)[0]
+    t = re.split(r"Now you can get handpicked stories|Join Our Whatsapp|Follow Us :|Get the latest updates in Hyderabad"
+                 r"|Also Read:|Click here to|\n\s*Correction:", t)[0]
     t = re.sub(r"https?://\S+", " ", t)
     t = re.sub(r"[ \t\u00a0]+", " ", t)
     t = re.sub(r"\s*\n\s*", "\n", t)
@@ -145,7 +147,10 @@ def classify(title: str, text: str) -> str:
         r"|\bannounces?\b|\bto take up\b|\bthere will be\b|\bfrom \d",
         head, re.I,
     )
-    if future and (TIME_RE.search(text) or DATE_RE.search(head)):
+    cut_near_supply = re.search(
+        r"supply[^.]{0,60}?(?:disrupt|interrupt|suspen|shut|halt|be affected|be hit)"
+        r"|(?:disrupt|interrupt|suspen|shut|halt)\w*[^.]{0,40}?supply|no (?:drinking )?water", head, re.I)
+    if future and (TIME_RE.search(text) or DATE_RE.search(head)) and (CUT.search(title) or cut_near_supply):
         return "planned"
     return "ongoing" if CUT.search(title) else "other"
 
@@ -298,6 +303,27 @@ def _window_in(text: str, published: datetime, default_day: Optional[_Tok] = Non
     return None
 
 
+def _day_only(title: str, text: str, published: datetime):
+    """No clock times given ("a 10-hour disruption on Wednesday, December 23"):
+    keep the day, mark the confidence "day" so the page says the time wasn't given."""
+    cut = r"(?:disrupt|shut\s?-?down|interrupt|suspen|cut|halt|hit)\w*"
+    if not re.search(rf"(?:water|supply)[^.]{{0,40}}\b{cut}|\b{cut}[^.]{{0,25}}(?:water|supply)", title, re.I) \
+            or re.search(r"\bbills?\b|tanker|motor|fine", title, re.I):
+        return None, None, "low"
+    pub = to_ist(published)
+    for block in (title, text[:600]):
+        for t in _tokens(block):
+            if t.kind not in ("date", "weekday"):
+                continue
+            # "on Dec 23", "on Wednesday, December 23": a day ahead, not "till Nov 13"
+            if not re.search(r"\bon\s+(?:\w+,?\s+)?$", block[max(0, t.start - 20):t.start], re.I):
+                continue
+            day = _resolve_date(t, pub)
+            if pub.date() < day.date() <= (pub + timedelta(days=45)).date():
+                return day, None, "day"
+    return None, None, "low"
+
+
 def _window_with_title_day(text, title, published, day_tok):
     # Re-run with token positions from the title mapped to a day only.
     return _window_in(text, published, default_day=_Tok(day_tok.kind, -1, -1, day_tok.value))
@@ -319,12 +345,19 @@ def find_window(title: str, text: str, published: datetime):
     """Return (start, end, confidence)."""
     # A day named in the title ("... on Wednesday") is the fallback for
     # notices whose body says only "from 10 am to 8 pm".
+    # Failing that, the first day named early in the text ("on Wednesday 23 Dec").
     title_days = [t for t in _tokens(title) if t.kind in ("date", "weekday")]
+    title_days += [t for t in _tokens(text[:600]) if t.kind in ("date", "weekday")]
+    pub = to_ist(published)
+    rel = re.search(r"\b(today|tomorrow)\b", title, re.I)
+    if rel:
+        d = pub + timedelta(days=1 if rel.group(1).lower() == "tomorrow" else 0)
+        title_days.insert(0, _Tok("date", -1, -1, (d.year, d.month, d.day)))
     found = _window_in(text, published)
     if found is None and title_days:
         found = _window_with_title_day(text, title, published, title_days[0])
     if found is None:
-        return None, None, "low"
+        return _day_only(title, text, published)
     start, end, both = found
     if end is None:
         hours = _duration_hours(f"{title} {text}")
@@ -351,7 +384,7 @@ AREA_TRIGGERS = re.compile(
     r"|supply (?:will|would) be (?:disrupted|stopped|halted|affected) in(?=\s+[A-Z][^.]*,[^.]*,)"
     r"|following areas[^:.]*:|areas such as|localities such as|areas like"
     rf"|areas in the city and suburbs {_INC}|(?:several|many|some) areas,? {_INC}|localities,? {_INC}"
-    rf"|areas where [^.,:]{{0,60}}? {_INC}|low[- ]pressure suppl(?:y|ies) will be (?:at|in)"
+    rf"|areas where [^.,:]{{0,60}}? (?:{_INC}|are)|low[- ]pressure suppl(?:y|ies) will be (?:at|in)"
     # "... from 10 pm on June 25 in Shaikpet, Jubilee Hills, ..."
     r"|(?:(?<=\bam )|(?<=\bpm )|(?<=noon )|(?<=\d ))in(?=\s+[A-Z][^.]*,[^.]*,))\s*",
     re.I,
@@ -392,7 +425,9 @@ def _split_list(chunk: str) -> list[str]:
             continue
         if len(p.split()) >= 4 and p[0].islower():
             continue
-        p = re.sub(r"^(?:in|at|also|like|as well as)\s+", "", p, flags=re.I)
+        p = re.sub(r"^(?:in|at|also|like|as well as|includ\w*)\s+", "", p, flags=re.I)
+        if re.match(r"(?:where|under|division|which|that)\b", p, re.I):
+            continue
         if not p or len(p) > 60 or len(p) < 2:
             continue
         if _VERBY.search(p) and len(p.split()) > 3:
@@ -484,6 +519,8 @@ def parse_item(url: str, title: str, body: str, published: datetime, source: str
         n.reason = extract_reason(text)
     if kind == "planned":
         n.start, n.end, n.confidence = find_window(title, text, published)
+        if n.confidence == "day":
+            n.duration = _duration_hours(f"{title} {text}")
         if n.start is None:
-            n.kind = "ongoing"
+            n.kind = "ongoing" if CUT.search(title) else "other"
     return n

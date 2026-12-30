@@ -24,6 +24,9 @@ EVENING_HOUR = 19  # 7 PM IST the day before
 
 def window_text(e: Event) -> str:
     start = to_ist(e.start)
+    if e.confidence == "day":
+        hrs = f" for {e.hours:g} hours" if e.hours else ""
+        return f"{fmt(start).split(',')[0]}{hrs}, times not given yet"
     if e.end is None:
         return f"from {fmt(start)}"
     end = to_ist(e.end)
@@ -76,6 +79,8 @@ class OutboxNotifier:
 def heads_up_time(e: Event) -> datetime:
     """7 PM the day before the cut, or the announcement time if later."""
     start = to_ist(e.start)
+    if e.confidence == "day":
+        start = start.replace(hour=6)  # assume an early start when no time was given
     evening = (start - timedelta(days=1)).replace(hour=EVENING_HOUR, minute=0, second=0, microsecond=0)
     if evening >= start:  # cut starts before 7 PM the day before can't happen, but be safe
         evening = start - timedelta(hours=3)
@@ -86,7 +91,7 @@ def due_alerts(events: list[Event], subscribers: list[dict], was_sent, now: date
     """Yield (subscriber, event, kind) for alerts that should go out now."""
     now = to_ist(now)
     for e in events:
-        ends = to_ist(e.end or e.start + timedelta(hours=6))
+        ends = to_ist(e.ends)
         for s in subscribers:
             if s["area_id"] not in e.area_ids:
                 continue

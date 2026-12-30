@@ -20,7 +20,7 @@ from wateralerts.sources import parse_feed  # noqa: E402
 
 NOT_A_PLACE = re.compile(
     r"reservoir|command|connections?|off-?take|points|industrial area|railway area|bulk|"
-    r"consumers|several|^some |^other|^nearby|\bwards?\b|^areas?\b",
+    r"consumers|several|^some |^other|^nearby|\bwards?\b|^areas?\b|^division|^under |^where |^include",
     re.I,
 )
 
