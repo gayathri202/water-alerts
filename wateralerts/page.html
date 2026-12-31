@@ -496,7 +496,7 @@ function renderMine(now, place, upcoming) {
       <div><h2>Can't confirm for ${esc(place.name)} right now.</h2><p>No cuts were found as of ${esc(checkedAt())}, but that check is over an hour old.</p></div></div>`;
   } else if (!hits.length) {
     mine.innerHTML = `<div class="alert ok"><div class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></div>
-      <div><h2>No cuts for ${esc(place.name)} found in the notices so far.</h2><p>The board can announce cuts at short notice, so check back or keep this page on your home screen.</p></div></div>`;
+      <div><h2>No upcoming cuts for ${esc(place.name)} in the notices so far.</h2><p>The board can announce cuts at short notice, so check back or keep this page on your home screen.</p></div></div>`;
   } else {
     const e = hits[0];
     mine.innerHTML = `<div class="alert ok"><div class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M12 7v6M12 16.5v.5"/></svg></div>
@@ -538,7 +538,7 @@ function starterChips(upcoming, recent) {
   const e = upcoming.find(x => x.status === "scheduled") || recent[0];
   const ids = e ? e.area_ids.slice(0, 5) : [];
   hint.innerHTML = ids.length
-    ? `<div>${upcoming.length ? "In the next notice" : "In the latest notice"}:</div><div class="chips" style="margin-top:8px">${ids.map(id => placeChip(placeById[id])).join("")}</div>`
+    ? `<div>${upcoming.length ? "In the next notice" : "In the latest notice"}:</div><div class="chips" style="margin-top:8px">${ids.map(id => `<button class="chip" type="button" data-id="${id}">${esc(placeById[id].name)}</button>`).join("")}</div>`
     : "";
 }
 

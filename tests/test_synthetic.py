@@ -142,7 +142,7 @@ class TestSamplePage(unittest.TestCase):
         self.assertIn("stale", r["freshClass"])
         self.assertIn("may be out of date", r["fresh"])
         self.assertIn("Can't confirm for Bowenpally", r["mine"])
-        self.assertNotIn("No cuts for Bowenpally", r["mine"])
+        self.assertNotIn("No upcoming cuts for Bowenpally", r["mine"])
 
     def test_vague_name_is_not_auto_picked(self):
         r = self.page("2027-01-11T09:00:00+05:30", "2027-01-11T09:30:00+05:30", "", "nagar")

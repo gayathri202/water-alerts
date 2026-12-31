@@ -276,7 +276,7 @@ class TestPage(unittest.TestCase):
 
     def test_area_not_affected(self):
         r = self.run_page("2026-12-22T20:00:00+05:30", "kukatpally")
-        self.assertIn("No cuts for Kukatpally found in the notices so far", r["mine"])
+        self.assertIn("No upcoming cuts for Kukatpally in the notices so far", r["mine"])
 
     def test_js_fold_matches_python(self):
         r = self.run_page("2026-12-22T20:00:00+05:30", "")
