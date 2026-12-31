@@ -49,6 +49,8 @@ python -m unittest discover -s tests -t .
 - **Area names:** pressing Enter picks an area only when the name is exact or
   only one area matches. Otherwise it asks you to pick, and each choice shows
   the areas it is usually listed with, since colony names repeat across the city.
+  A colony that no earlier notice named is added to the list as soon as a notice
+  names it, so it can be searched straight away.
 - **Past cuts:** the page only knows the announced schedule, so a past cut reads
   "Scheduled window ended; restoration not confirmed."
 - **Map:** positions come from OpenStreetMap and cover only part of the areas.

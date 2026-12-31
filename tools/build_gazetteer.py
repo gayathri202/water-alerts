@@ -18,11 +18,7 @@ from wateralerts.areas import build_gazetteer  # noqa: E402
 from wateralerts.parser import parse_item  # noqa: E402
 from wateralerts.sources import parse_feed  # noqa: E402
 
-NOT_A_PLACE = re.compile(
-    r"reservoir|command|connections?|off-?take|points|industrial area|railway area|bulk|"
-    r"consumers|several|^some |^other|^nearby|\bwards?\b|^areas?\b|^division|^under |^where |^include",
-    re.I,
-)
+from wateralerts.areas import NOT_A_PLACE  # noqa: E402
 
 
 def main(paths):

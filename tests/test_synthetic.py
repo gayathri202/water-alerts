@@ -16,7 +16,7 @@ from datetime import datetime
 from pathlib import Path
 
 from wateralerts import cli
-from wateralerts.areas import load_gazetteer
+from wateralerts.areas import extend_gazetteer, load_gazetteer
 from wateralerts.events import build_events
 from wateralerts.parser import parse_item
 from wateralerts.site import build_site
@@ -34,6 +34,12 @@ def ist(s):
 
 def notices():
     return [parse_item(i.url, i.title, i.body, i.published, i.source) for i in parse_feed(FEED, "synthetic")]
+
+
+def places(ns=None):
+    ns = notices() if ns is None else ns
+    return extend_gazetteer(load_gazetteer(), [a for n in ns if n.kind in ("planned", "postponed", "ongoing")
+                                                for a in n.areas])
 
 
 def by_slug(slug):
@@ -65,6 +71,15 @@ class TestSampleNotices(unittest.TestCase):
         self.assertIsNone(n.end)
         self.assertEqual(n.confidence, "low")
         self.assertEqual(n.areas, ["Bowenpally", "Begumpet"])
+
+    def test_new_area_becomes_a_place(self):
+        # "Kindi Basti" is in no earlier notice, so it isn't in the saved area list.
+        self.assertFalse(any(p["name"] == "Kindi Basti" for p in load_gazetteer()))
+        gaz = places()
+        kb = next(p for p in gaz if p["name"] == "Kindi Basti")
+        jan20 = next(e for e in build_events(notices(), gaz) if e.start == ist("2027-01-20T10:00"))
+        self.assertIn(kb["id"], jan20.area_ids)
+        self.assertEqual(len(gaz), len(places()))  # the saved list isn't changed
 
     def test_not_a_cut(self):
         self.assertEqual(by_slug("water-bills").kind, "other")
@@ -126,7 +141,8 @@ class TestSamplePage(unittest.TestCase):
                        "last_ok": built, "items": 5, "error": ""}]
             # Only the notices published by the build time, as on the real site.
             known = [n for n in notices() if n.published <= ist(built[:16])]
-            page = build_site(build_events(known, load_gazetteer()), load_gazetteer(), d,
+            gaz = places(known)
+            page = build_site(build_events(known, gaz), gaz, d,
                               now=ist(built[:16]), health=health)
             out = subprocess.run(["node", str(HERE / "page_harness.js"), str(page), at, area, query],
                                  capture_output=True, text=True, check=True).stdout
@@ -160,6 +176,11 @@ class TestSamplePage(unittest.TestCase):
         self.assertIn("Scheduled window ended; restoration not confirmed.", r["recentShare"])
         self.assertNotIn("over now", r["recentShare"])
         self.assertNotIn("store water", r["recentShare"].lower())
+
+    def test_new_area_can_be_picked_by_another_spelling(self):
+        r = self.page("2027-01-19T10:00:00+05:30", "2027-01-19T10:30:00+05:30", "", "Kindi Basthi")
+        self.assertEqual(r["chosen"], "kindi-basti")
+        self.assertIn("No water tomorrow in Kindi Basti", r["mine"])
 
     def test_day_only_says_times_not_given(self):
         r = self.page("2027-01-13T09:00:00+05:30", "2027-01-13T09:30:00+05:30")

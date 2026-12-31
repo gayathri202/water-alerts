@@ -18,7 +18,7 @@ import time
 from datetime import datetime
 from pathlib import Path
 
-from .areas import find_area, load_gazetteer
+from .areas import extend_gazetteer, find_area, load_gazetteer
 from .events import build_events
 from .notify import ConsoleNotifier, OutboxNotifier, send_due, window_text
 from .parser import parse_item
@@ -28,9 +28,13 @@ from .store import Store
 from .timeutil import now_ist, to_ist
 
 
-def load_events(store: Store):
+def load_events(store: Store, with_places: bool = False):
     notices = [parse_item(i["url"], i["title"], i["body"], i["published"], i["source"]) for i in store.items()]
-    return build_events(notices, load_gazetteer())
+    # Area names that no earlier notice used become places too, so they can be searched.
+    gaz = extend_gazetteer(load_gazetteer(), [a for n in notices if n.kind in ("planned", "postponed", "ongoing")
+                                              for a in n.areas])
+    events = build_events(notices, gaz)
+    return (events, gaz) if with_places else events
 
 
 def cmd_check(args, store, fetcher=None):
@@ -53,9 +57,9 @@ def cmd_check(args, store, fetcher=None):
 
 
 def cmd_build(args, store):
-    events = load_events(store)
+    events, places = load_events(store, with_places=True)
     now = to_ist(datetime.fromisoformat(args.now)) if getattr(args, "now", None) else now_ist()
-    path = build_site(events, load_gazetteer(), args.out, now=now, page_url=args.page_url or "",
+    path = build_site(events, places, args.out, now=now, page_url=args.page_url or "",
                       demo=bool(getattr(args, "now", None)), health=store.feed_health())
     print(f"page written: {path} ({len(events)} events)")
     return 0

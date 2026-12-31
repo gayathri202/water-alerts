@@ -110,6 +110,38 @@ def load_gazetteer(path: str = str(GAZETTEER_PATH)) -> list[dict]:
     return json.loads(p.read_text(encoding="utf-8"))
 
 
+NOT_A_PLACE = re.compile(
+    r"reservoir|command|connections?|off-?take|points|industrial area|railway area|bulk|"
+    r"consumers|several|^some |^other|^nearby|\bwards?\b|^areas?\b|^division|^under |^where |^include",
+    re.I,
+)
+
+
+def extend_gazetteer(gazetteer: list[dict], names: list[str]) -> list[dict]:
+    """Add the area names that new notices use and the saved list doesn't know yet,
+    so a colony named for the first time can be searched and matched at once.
+    Returns a new list; the saved list is left as it is."""
+    out = list(gazetteer)
+    taken = {e["id"] for e in out}
+    known = set().union(*(alias_keys(e) for e in out)) if out else set()
+    for n in names:
+        n = re.sub(r"\s+", " ", n).strip(" .,-")
+        if not (2 < len(n) <= 40 and re.search(r"[A-Za-z]{3}", n)) or NOT_A_PLACE.search(n):
+            continue
+        if not n[0].isupper() or len(n.split()) > 5:
+            continue
+        if fold(n) in known or notice_area_ids([n], out):
+            continue
+        known.add(fold(n))
+        base = re.sub(r"[^a-z0-9]+", "-", n.lower()).strip("-") or "place"
+        pid, i = base, 2
+        while pid in taken:
+            pid, i = f"{base}-{i}", i + 1
+        taken.add(pid)
+        out.append({"id": pid, "name": n, "aliases": [], "seen": 1, "auto": True})
+    return out
+
+
 def alias_keys(entry: dict) -> set[str]:
     keys = entry.get("_keys")
     if keys is None:
