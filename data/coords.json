@@ -1,4 +1,10 @@
 {
+"a-c-guards": null,
+"a-s-rao-nagar": null,
+"abids": [
+17.38948,
+78.47718
+],
 "adarsh-nagar": [
 17.32218,
 78.42943
@@ -16,6 +22,11 @@
 17.50837,
 78.39412
 ],
+"afzal-gunj": null,
+"aghapura": [
+17.38918,
+78.46527
+],
 "ahmed-nagar": [
 17.40407,
 78.44423
@@ -28,6 +39,10 @@
 17.34563,
 78.47268
 ],
+"alijah-kotla": [
+17.36055,
+78.4801
+],
 "alkapuri": [
 17.36623,
 78.55498
@@ -37,10 +52,18 @@
 78.54739
 ],
 "allabanda": null,
+"allwyn-colony": [
+17.49204,
+78.34995
+],
 "almasguda": null,
 "alwal": [
 17.50223,
 78.50886
+],
+"amberpet": [
+17.38618,
+78.51147
 ],
 "ameenpur": null,
 "ameerpet": [
@@ -48,10 +71,15 @@
 78.44825
 ],
 "ameerpet-low-pressure-water-supply": null,
+"ammuguda": [
+17.49674,
+78.53919
+],
 "anand-nagar": [
 17.37308,
 78.57462
 ],
+"anandbagh": null,
 "anna-nagar": [
 17.45163,
 78.48112
@@ -81,12 +109,25 @@
 "autonagar": null,
 "ayyappa-society": null,
 "azam-nagar": null,
+"azamabad": [
+17.40402,
+78.50438
+],
+"azampura": [
+17.37619,
+78.49087
+],
 "babanagar": null,
 "bachupally": null,
 "badangpet": null,
+"badichowdi": null,
 "bahadurpura": [
 17.35707,
 78.45454
+],
+"bairamalguda": [
+17.34216,
+78.54576
 ],
 "balaji-layout": null,
 "balajinagar": null,
@@ -94,6 +135,10 @@
 "balamrai-pump-house": null,
 "balanagar": null,
 "balapur": null,
+"balkampet": [
+17.44692,
+78.45045
+],
 "balsetty-khet": null,
 "bandlaguda": [
 17.37149,
@@ -108,17 +153,31 @@
 17.45543,
 78.43145
 ],
+"bank-street": null,
 "bansilalpet": null,
 "barkas": [
 17.31552,
 78.4765
 ],
 "barkas-bhojagutta": null,
+"barkatpura": [
+17.39261,
+78.49697
+],
+"basheerbagh": [
+17.40109,
+78.47588
+],
+"bazarghat": null,
 "beeramguda": [
 17.50912,
 78.30046
 ],
 "beerappagadda": null,
+"begum-bazaar": [
+17.37308,
+78.47055
+],
 "begumpet": [
 17.44619,
 78.46302
@@ -161,6 +220,10 @@
 ],
 "boduppal": null,
 "bogulakunta": null,
+"bolarum": [
+17.52982,
+78.51551
+],
 "bollaram": [
 17.50274,
 78.36458
@@ -189,8 +252,24 @@
 17.44633,
 78.49832
 ],
+"central-excise-colony": [
+17.39956,
+78.51491
+],
 "certain-in-dilsukhnagar": null,
+"chaderghat": [
+17.38203,
+78.49253
+],
 "chaitanya-basti": null,
+"chaitanyapuri": [
+17.37302,
+78.53626
+],
+"champapet": [
+17.34457,
+78.51697
+],
 "chanakyapuri": [
 17.36068,
 78.56014
@@ -200,6 +279,7 @@
 78.49658
 ],
 "chandanagar": null,
+"chandrayan-gutta": null,
 "chandulal-baradari": [
 17.35184,
 78.46039
@@ -207,7 +287,18 @@
 "chanikyapuri": null,
 "charabanda-raju-colony": null,
 "charlapalli": null,
+"chatta-bazaar": null,
 "chengicherla": null,
+"cheriyal": null,
+"cherlapally": [
+17.46875,
+78.60249
+],
+"chevella": null,
+"chikkadpally": [
+17.40094,
+78.49763
+],
 "chilkalguda": [
 17.43153,
 78.50716
@@ -221,11 +312,13 @@
 17.40968,
 78.45705
 ],
+"chintalakunta": null,
 "coca-cola": [
 17.45412,
 78.55645
 ],
 "control-room": null,
+"dabirpura": null,
 "dammaiguda": null,
 "dar-ul-shifa": [
 17.3694,
@@ -241,6 +334,11 @@
 "devender-nagar": null,
 "devendra-nagar": null,
 "dharmasai-shamshabad": null,
+"dhoolpet": [
+17.37216,
+78.46054
+],
+"dilsukhnagar": null,
 "dnm-colony": null,
 "domalguda": [
 17.40785,
@@ -259,6 +357,15 @@
 "durga-nagar": [
 17.45123,
 78.53984
+],
+"durgabai-deshmukh-colony": [
+17.40407,
+78.5173
+],
+"ecil-x-roads": null,
+"edi-bazar": [
+17.35124,
+78.4911
 ],
 "elugutta": null,
 "erragadda": [
@@ -287,6 +394,10 @@
 17.44362,
 78.35196
 ],
+"gaddiannaram": [
+17.36368,
+78.52397
+],
 "gajularamaram": [
 17.52718,
 78.42001
@@ -310,6 +421,7 @@
 78.40359
 ],
 "ghanpur-medchal-shamirpet": null,
+"ghatkesar": null,
 "godeki-khabar": null,
 "gokul-plots": null,
 "golconda": [
@@ -320,11 +432,28 @@
 17.40428,
 78.51576
 ],
+"golnaka": [
+17.39011,
+78.50836
+],
 "goods-shed-road": null,
 "gopal-nagar": [
 17.44727,
 78.52641
 ],
+"goshamahal": [
+17.38058,
+78.46885
+],
+"gowlidoddi": [
+17.42905,
+78.32619
+],
+"gudimalkapur": [
+17.38792,
+78.43712
+],
+"gulzar-houz": null,
 "gundlapochampally": null,
 "gunfoundry": [
 17.39364,
@@ -353,6 +482,14 @@
 "hardware-park": null,
 "hasmathpet": null,
 "hassan-nagar": null,
+"hastinapuram": [
+17.32914,
+78.55421
+],
+"hayathnagar": [
+17.32811,
+78.60454
+],
 "hcy": null,
 "hf-nagar": [
 17.46833,
@@ -362,7 +499,15 @@
 17.41642,
 78.37688
 ],
+"himayatnagar": [
+17.40398,
+78.48819
+],
 "hindi-nagar": null,
+"hitec-city": [
+17.45081,
+78.38345
+],
 "hmt-nagar": [
 17.42289,
 78.54795
@@ -390,6 +535,7 @@
 17.49846,
 78.3819
 ],
+"ibrahim-patnam": null,
 "ida": [
 17.52041,
 78.45145
@@ -398,6 +544,10 @@
 "indira-nagar": [
 17.4217,
 78.51808
+],
+"izzat-nagar": [
+17.46815,
+78.37253
 ],
 "jagadgirigutta": [
 17.50204,
@@ -409,6 +559,7 @@
 ],
 "jai-bhim-nagar": null,
 "jalpally": null,
+"jamia-osmania": null,
 "janata-nagar": null,
 "jangammet": [
 17.33625,
@@ -418,6 +569,10 @@
 "jeedimetla": [
 17.50965,
 78.47866
+],
+"jillelguda": [
+17.33076,
+78.54085
 ],
 "jinkalawada": null,
 "jp-nagar": [
@@ -429,6 +584,10 @@
 78.41029
 ],
 "jyothi-nagar": null,
+"kachiguda": [
+17.39004,
+78.49462
+],
 "kailasagiri": null,
 "kailasgiri-old": null,
 "kailash-hills": [
@@ -437,8 +596,30 @@
 ],
 "kaiser-nagar": null,
 "kaithlapur": null,
+"kakatiya-nagar": [
+17.39451,
+78.42592
+],
+"kalasiguda": null,
 "kalavati-nagar": null,
+"kamala-nagar": [
+17.32826,
+78.57702
+],
 "kammaguda": null,
+"kandlakoya": null,
+"kapra": [
+17.48464,
+78.56101
+],
+"karkhana": [
+17.47321,
+78.5115
+],
+"karmanghat": [
+17.34101,
+78.53297
+],
 "karmik-nagar": null,
 "karwan": [
 17.37601,
@@ -453,29 +634,62 @@
 78.39441
 ],
 "keesara": null,
+"khairatabad": [
+17.41177,
+78.4622
+],
 "khanapur": null,
+"kindi-basti": null,
 "kishan-bagh": [
 17.35753,
 78.44485
 ],
 "kismatpur": null,
+"kistareddypet": null,
 "kokapet": null,
 "kompally": null,
 "kondapur": [
 17.45879,
 78.37306
 ],
+"kothaguda": [
+17.4587,
+78.36388
+],
+"kothapet": null,
+"koti": [
+17.38473,
+78.48366
+],
 "kphb-colony": [
 17.49221,
 78.39736
+],
+"krishna-nagar": [
+17.43305,
+78.42467
 ],
 "kukatpally": [
 17.49308,
 78.40544
 ],
+"kushaiguda": [
+17.48255,
+78.57264
+],
+"laad-bazaar": [
+17.36251,
+78.47298
+],
+"lab-quarters": null,
+"lakdikapool": null,
 "lakshmi-nagar": [
 17.35598,
 78.50971
+],
+"lal-darwaza": [
+17.34639,
+78.47745
 ],
 "lalaguda": [
 17.44057,
@@ -487,6 +701,10 @@
 78.39253
 ],
 "langer-houz": null,
+"lb-nagar": [
+17.35016,
+78.55109
+],
 "lbs-nagar": null,
 "lenin-nagar": [
 17.51326,
@@ -497,6 +715,11 @@
 17.48818,
 78.31611
 ],
+"lingojiguda": [
+17.34788,
+78.53646
+],
+"lothkunta": null,
 "machabollaram": null,
 "madhapur": [
 17.44089,
@@ -507,18 +730,30 @@
 17.3927,
 78.5314
 ],
+"madina": [
+17.39165,
+78.44952
+],
 "madinaguda": [
 17.49179,
 78.34231
 ],
 "mahabub-mansion": null,
+"maharajgunj": null,
+"mahatma-gandhi-road": null,
 "mahendra-hills": null,
 "mailardevpally": [
 17.32002,
 78.44606
 ],
+"maisammaguda": null,
 "maisaram": null,
 "maitri-nagar": null,
+"maktha-mahaboobpet": null,
+"malakpet": [
+17.37367,
+78.49965
+],
 "malaysian-township": [
 17.47935,
 78.39137
@@ -527,6 +762,7 @@
 17.45118,
 78.5369
 ],
+"mallampet": null,
 "mallapur": [
 17.44054,
 78.57886
@@ -555,15 +791,25 @@
 78.5049
 ],
 "maruthinagar": null,
+"masab-tank": [
+17.40296,
+78.45075
+],
 "mayuri-nagar": [
 17.51165,
 78.3677
 ],
+"medchal": [
+17.36303,
+78.5769
+],
+"medical-devices-park": null,
 "medipalli": null,
 "meerpet": [
 17.45464,
 78.57155
 ],
+"mehboob-ki-mehendi": null,
 "mehdipatnam": [
 17.39426,
 78.43425
@@ -577,8 +823,10 @@
 17.42905,
 78.52524
 ],
+"mg-road-james-street": null,
 "mig-i": null,
 "migh": null,
+"minister-road": null,
 "mir-alam": null,
 "misrigunj": null,
 "miyapur": [
@@ -590,19 +838,31 @@
 17.35753,
 78.47708
 ],
+"moin-bagh": null,
+"moinabad": null,
 "moosapet": [
 17.46853,
 78.42067
+],
+"moosarambagh": [
+17.37435,
+78.51608
 ],
 "motinagar": null,
 "moula-ali": [
 17.46171,
 78.55714
 ],
+"mozamjahi-market": null,
 "ms-makta": [
 17.42209,
 78.46368
 ],
+"musheerabad": [
+17.41914,
+78.49857
+],
+"mylargadda": null,
 "mytas": null,
 "nacharam": [
 17.42849,
@@ -618,12 +878,25 @@
 78.30604
 ],
 "nallagutta": null,
+"nallakunta": [
+17.3975,
+78.50557
+],
+"namalagundu": [
+17.42091,
+78.51688
+],
 "nampally": [
 17.39185,
 78.46601
 ],
 "nampally-south-central-railway": null,
+"nanakramguda": [
+17.42178,
+78.33798
+],
 "nandu-nagar": null,
+"narapally": null,
 "narayanguda": [
 17.39812,
 78.4885
@@ -635,14 +908,31 @@
 17.43112,
 78.43089
 ],
+"nawab-saheb-kunta": [
+17.33979,
+78.45784
+],
+"nayapul": null,
 "neemkar-nagar": null,
+"nehru-nagar": [
+17.48211,
+78.32458
+],
 "neknampur": null,
+"neredmet": [
+17.47045,
+78.53601
+],
 "new-mla-quarters": [
 17.40521,
 78.47317
 ],
 "nims": null,
 "nizampet": null,
+"noorkhan-bazar": [
+17.37068,
+78.4842
+],
 "north-lallaguda": null,
 "npa": null,
 "nrr-puram-sites-1": null,
@@ -657,9 +947,27 @@
 78.56243
 ],
 "old-mallepally": null,
+"old-neredmet": [
+17.47207,
+78.538
+],
 "old-peerzadiguda": null,
 "om-nagar": null,
+"osman-nager": null,
+"padmanabha-nagar-colony": [
+17.38838,
+78.42925
+],
 "padmarao-nagar": null,
+"pan-bazar": [
+17.43461,
+78.48929
+],
+"paradise-circle": null,
+"parsigutta": [
+17.41559,
+78.5113
+],
 "patancheru": [
 17.52861,
 78.26743
@@ -670,6 +978,10 @@
 17.43879,
 78.47138
 ],
+"patny": [
+17.4397,
+78.49478
+],
 "pattigutta": null,
 "pdp": null,
 "pedda-amberpet": null,
@@ -678,6 +990,8 @@
 78.40737
 ],
 "peerzadiguda": null,
+"pet-basheerabad": null,
+"pisal-banda": null,
 "pocharam": null,
 "prabhakar-reddy-nagar": null,
 "prabhat-nagar": null,
@@ -701,7 +1015,13 @@
 "prashasan-nagar-partial": null,
 "pratibha-nagar": null,
 "prem-nagar": null,
+"punjagutta": null,
 "puppalguda": null,
+"purana-pul": [
+17.36668,
+78.45929
+],
+"putlibowli": null,
 "quthbullapur": [
 17.49667,
 78.46064
@@ -721,6 +1041,7 @@
 78.31249
 ],
 "railways": null,
+"raj-bhavan-road": null,
 "raj-nagar": null,
 "rajendranagar": [
 17.33462,
@@ -738,30 +1059,55 @@
 17.43257,
 78.4886
 ],
+"ramnagar": [
+17.40588,
+78.50067
+],
 "rampally": [
 17.46449,
 78.64898
 ],
+"rani-gunj": null,
+"rasoolpura": [
+17.44716,
+78.4786
+],
+"rastrapathi-road": null,
 "rc-puram": null,
 "red-hills": [
 17.39829,
 78.46425
 ],
 "reddy-s-labs": null,
+"rein-bazar": [
+17.35306,
+78.49501
+],
 "renuka-nagar": null,
 "riasat-nagar": null,
 "riayasathnagar": null,
 "roda-mistri-nagar": null,
+"rp-road": null,
+"rtc-x-roads": null,
+"safilguda": [
+17.46652,
+78.53987
+],
 "sahebnagar": null,
 "saibaba-nagar": null,
 "saidabad": [
 17.35953,
 78.5148
 ],
+"saifabad": [
+17.40479,
+78.46584
+],
 "sainathpuram": null,
 "sainik-puri": null,
 "samathanagar": null,
 "sanathnagar": null,
+"sanghi-nagar": null,
 "sanjay-gandhi-nagar": null,
 "sanjay-nagar": null,
 "santosh-nagar": [
@@ -790,18 +1136,30 @@
 17.38864,
 78.38223
 ],
+"secunderabad": [
+17.43372,
+78.50068
+],
 "secunderabad-cantonment": null,
 "secunderabad-cantonment-board": null,
 "serilingampally": [
 17.46672,
 78.34042
 ],
+"shadnagar": null,
+"shah-ali-banda": [
+17.35305,
+78.47175
+],
+"shahran-market": null,
 "shaikpet": [
 17.4058,
 78.40065
 ],
 "shaikpet-allabanda": null,
+"shamirpet": null,
 "shamshabad": null,
+"shanker-mutt": null,
 "shapur": [
 17.51734,
 78.4451
@@ -823,6 +1181,14 @@
 78.6029
 ],
 "shivamma-basti": null,
+"sikh-village": [
+17.4601,
+78.48729
+],
+"sindhi-colony": [
+17.44122,
+78.48105
+],
 "sitaphalmandi": [
 17.42973,
 78.51743
@@ -854,6 +1220,10 @@
 78.43075
 ],
 "sri-sai-rtc-colony": null,
+"srinagar-colony": [
+17.43123,
+78.4338
+],
 "srinivasanagar": null,
 "sriram-colony": null,
 "sriram-nagar": [
@@ -866,6 +1236,10 @@
 "suleman-nagar": [
 17.34869,
 78.42312
+],
+"sultan-bazar": [
+17.38704,
+78.48696
 ],
 "suprabhat-nagar": null,
 "suraram": [
@@ -884,17 +1258,33 @@
 "tellapur": null,
 "telugu-thalli-nagar": null,
 "thumkunta": null,
+"tilaknagar": null,
+"tirumalagiri": [
+17.47467,
+78.50695
+],
 "tolichowki": [
 17.40029,
 78.41181
 ],
+"trimulgherry": [
+17.46395,
+78.48373
+],
 "trishul-lines": null,
 "tsiic-colony": null,
+"tukaramgate": null,
 "tukkuguda": null,
+"udden-gadda": null,
+"umdanagar": null,
 "university-of-hyderabad": null,
 "uppal": [
 17.40251,
 78.56126
+],
+"uppuguda": [
+17.34081,
+78.48418
 ],
 "ushodaya": [
 17.48974,
@@ -930,9 +1320,17 @@
 ],
 "venkateshwara-nagar": null,
 "venkatrao-nagar": null,
+"vidyanagar": [
+17.40194,
+78.50958
+],
 "vijayanagar-colony": [
 17.33282,
 78.60755
+],
+"vikrampuri": [
+17.41457,
+78.54555
 ],
 "vinay-nagar": [
 17.35154,
@@ -946,6 +1344,7 @@
 "vishwakarma-colony": null,
 "vivekanandanagar": null,
 "waddar-basti": null,
+"warsiguda": null,
 "weaker-colony-in-site-3": null,
 "yadav-basti": null,
 "yakutpura": [
