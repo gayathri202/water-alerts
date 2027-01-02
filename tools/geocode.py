@@ -1,4 +1,4 @@
-"""Find a map position for each place in data/areas.json, once.
+"""Find a map position for each place in data/areas.json and data/places_extra.json, once.
 
 Uses OpenStreetMap's Nominatim service within its usage policy: at most one
 request a second, an identifying User-Agent, and results kept in
@@ -41,7 +41,9 @@ def lookup(name: str):
 
 
 def main(limit=None):
-    areas = json.loads(AREAS.read_text(encoding="utf-8"))
+    sys.path.insert(0, str(ROOT))
+    from wateralerts.areas import load_gazetteer  # includes data/places_extra.json
+    areas = load_gazetteer(str(AREAS))
     coords = json.loads(COORDS.read_text(encoding="utf-8")) if COORDS.exists() else {}
     todo = [a for a in areas if a["id"] not in coords]
     if limit:

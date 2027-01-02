@@ -1,0 +1,1189 @@
+{
+ "_note": "Localities added so people can search them before any notice names them. From Wikipedia's List of neighbourhoods in Hyderabad (2 Jan 2027), plus areas residents asked for. Names already in areas.json are skipped when loading.",
+ "places": [
+  {
+   "name": "Ameerpet",
+   "aliases": []
+  },
+  {
+   "name": "Sanathnagar",
+   "aliases": []
+  },
+  {
+   "name": "Khairatabad",
+   "aliases": []
+  },
+  {
+   "name": "Musheerabad",
+   "aliases": []
+  },
+  {
+   "name": "Amberpet",
+   "aliases": []
+  },
+  {
+   "name": "Nampally",
+   "aliases": []
+  },
+  {
+   "name": "Secunderabad",
+   "aliases": []
+  },
+  {
+   "name": "Secunderabad Cantonment",
+   "aliases": []
+  },
+  {
+   "name": "HITEC City",
+   "aliases": [
+    "Hitech City",
+    "Hi-Tech City"
+   ]
+  },
+  {
+   "name": "Jubilee Hills",
+   "aliases": []
+  },
+  {
+   "name": "Serilingampally",
+   "aliases": []
+  },
+  {
+   "name": "Kukatpally",
+   "aliases": []
+  },
+  {
+   "name": "Patancheru",
+   "aliases": []
+  },
+  {
+   "name": "Balanagar",
+   "aliases": []
+  },
+  {
+   "name": "Qutbullapur",
+   "aliases": []
+  },
+  {
+   "name": "Medchal",
+   "aliases": []
+  },
+  {
+   "name": "Alwal",
+   "aliases": []
+  },
+  {
+   "name": "Malkajgiri",
+   "aliases": []
+  },
+  {
+   "name": "Kapra",
+   "aliases": []
+  },
+  {
+   "name": "Keesara",
+   "aliases": []
+  },
+  {
+   "name": "Uppal",
+   "aliases": []
+  },
+  {
+   "name": "Ghatkesar",
+   "aliases": []
+  },
+  {
+   "name": "Dilsukhnagar",
+   "aliases": []
+  },
+  {
+   "name": "LB Nagar",
+   "aliases": []
+  },
+  {
+   "name": "Saroornagar",
+   "aliases": []
+  },
+  {
+   "name": "Hayathnagar",
+   "aliases": []
+  },
+  {
+   "name": "Mehdipatnam",
+   "aliases": []
+  },
+  {
+   "name": "Rajendranagar",
+   "aliases": []
+  },
+  {
+   "name": "Shamshabad",
+   "aliases": []
+  },
+  {
+   "name": "Begumpet",
+   "aliases": []
+  },
+  {
+   "name": "SR Nagar",
+   "aliases": []
+  },
+  {
+   "name": "Prakash Nagar",
+   "aliases": []
+  },
+  {
+   "name": "Punjagutta",
+   "aliases": []
+  },
+  {
+   "name": "Balkampet",
+   "aliases": []
+  },
+  {
+   "name": "Bharat Nagar",
+   "aliases": []
+  },
+  {
+   "name": "Erragadda",
+   "aliases": []
+  },
+  {
+   "name": "Borabanda",
+   "aliases": []
+  },
+  {
+   "name": "Moti Nagar",
+   "aliases": []
+  },
+  {
+   "name": "Khairtabad",
+   "aliases": [
+    "Khairatabad"
+   ]
+  },
+  {
+   "name": "Somajiguda",
+   "aliases": []
+  },
+  {
+   "name": "Raj Bhavan Road",
+   "aliases": []
+  },
+  {
+   "name": "Lakdikapool",
+   "aliases": []
+  },
+  {
+   "name": "Saifabad",
+   "aliases": []
+  },
+  {
+   "name": "A.C. Guards",
+   "aliases": []
+  },
+  {
+   "name": "Masab Tank",
+   "aliases": []
+  },
+  {
+   "name": "Chintal Basti",
+   "aliases": []
+  },
+  {
+   "name": "Chikkadpally",
+   "aliases": []
+  },
+  {
+   "name": "Himayatnagar",
+   "aliases": []
+  },
+  {
+   "name": "Ashok Nagar",
+   "aliases": []
+  },
+  {
+   "name": "Domalguda",
+   "aliases": []
+  },
+  {
+   "name": "Hyderguda",
+   "aliases": []
+  },
+  {
+   "name": "Ramnagar",
+   "aliases": []
+  },
+  {
+   "name": "Azamabad",
+   "aliases": []
+  },
+  {
+   "name": "Adikmet",
+   "aliases": []
+  },
+  {
+   "name": "Nallakunta",
+   "aliases": []
+  },
+  {
+   "name": "Shanker Mutt",
+   "aliases": []
+  },
+  {
+   "name": "RTC X Roads",
+   "aliases": []
+  },
+  {
+   "name": "Vidyanagar",
+   "aliases": []
+  },
+  {
+   "name": "Narayanguda",
+   "aliases": []
+  },
+  {
+   "name": "Tilaknagar",
+   "aliases": []
+  },
+  {
+   "name": "Golnaka",
+   "aliases": []
+  },
+  {
+   "name": "Barkatpura",
+   "aliases": []
+  },
+  {
+   "name": "Shivam Road",
+   "aliases": []
+  },
+  {
+   "name": "Jamia Osmania",
+   "aliases": []
+  },
+  {
+   "name": "Kachiguda",
+   "aliases": []
+  },
+  {
+   "name": "Badichowdi",
+   "aliases": []
+  },
+  {
+   "name": "Abids",
+   "aliases": []
+  },
+  {
+   "name": "Aghapura",
+   "aliases": []
+  },
+  {
+   "name": "Koti",
+   "aliases": []
+  },
+  {
+   "name": "Bank Street",
+   "aliases": []
+  },
+  {
+   "name": "Boggulkunta",
+   "aliases": []
+  },
+  {
+   "name": "Chilkalguda",
+   "aliases": []
+  },
+  {
+   "name": "Kavadiguda",
+   "aliases": []
+  },
+  {
+   "name": "MG Road (James Street)",
+   "aliases": []
+  },
+  {
+   "name": "Minister Road",
+   "aliases": []
+  },
+  {
+   "name": "Mylargadda",
+   "aliases": []
+  },
+  {
+   "name": "Namalagundu",
+   "aliases": []
+  },
+  {
+   "name": "Padmarao Nagar",
+   "aliases": []
+  },
+  {
+   "name": "Pan bazar",
+   "aliases": []
+  },
+  {
+   "name": "Parsigutta",
+   "aliases": []
+  },
+  {
+   "name": "Patny",
+   "aliases": []
+  },
+  {
+   "name": "Rani Gunj",
+   "aliases": [
+    "Ranigunj"
+   ]
+  },
+  {
+   "name": "RP Road",
+   "aliases": []
+  },
+  {
+   "name": "Sindhi Colony",
+   "aliases": []
+  },
+  {
+   "name": "Sitaphalmandi",
+   "aliases": []
+  },
+  {
+   "name": "Tarnaka",
+   "aliases": []
+  },
+  {
+   "name": "Warsiguda",
+   "aliases": []
+  },
+  {
+   "name": "Bowenpally",
+   "aliases": []
+  },
+  {
+   "name": "Karkhana",
+   "aliases": []
+  },
+  {
+   "name": "Marredpally",
+   "aliases": []
+  },
+  {
+   "name": "Sikh Village",
+   "aliases": []
+  },
+  {
+   "name": "Trimulgherry",
+   "aliases": []
+  },
+  {
+   "name": "Vikrampuri",
+   "aliases": []
+  },
+  {
+   "name": "Gachibowli",
+   "aliases": []
+  },
+  {
+   "name": "Nanakramguda",
+   "aliases": []
+  },
+  {
+   "name": "Madhapur",
+   "aliases": []
+  },
+  {
+   "name": "Kondapur",
+   "aliases": []
+  },
+  {
+   "name": "Kothaguda",
+   "aliases": []
+  },
+  {
+   "name": "Kokapet",
+   "aliases": []
+  },
+  {
+   "name": "Narsingi",
+   "aliases": []
+  },
+  {
+   "name": "Banjara Hills",
+   "aliases": []
+  },
+  {
+   "name": "Film Nagar",
+   "aliases": []
+  },
+  {
+   "name": "Yousufguda",
+   "aliases": []
+  },
+  {
+   "name": "Srinagar colony",
+   "aliases": []
+  },
+  {
+   "name": "Chanda Nagar",
+   "aliases": []
+  },
+  {
+   "name": "Allwyn Colony",
+   "aliases": []
+  },
+  {
+   "name": "Hafeezpet",
+   "aliases": []
+  },
+  {
+   "name": "Madinaguda",
+   "aliases": []
+  },
+  {
+   "name": "Miyapur",
+   "aliases": []
+  },
+  {
+   "name": "Maktha Mahaboobpet",
+   "aliases": []
+  },
+  {
+   "name": "Bachupally",
+   "aliases": []
+  },
+  {
+   "name": "Nizampet",
+   "aliases": []
+  },
+  {
+   "name": "Pragathi Nagar",
+   "aliases": []
+  },
+  {
+   "name": "Moosapet",
+   "aliases": []
+  },
+  {
+   "name": "Mallampet",
+   "aliases": []
+  },
+  {
+   "name": "BHEL Township",
+   "aliases": []
+  },
+  {
+   "name": "RC Puram",
+   "aliases": []
+  },
+  {
+   "name": "Ameenpur",
+   "aliases": []
+  },
+  {
+   "name": "Beeramguda",
+   "aliases": []
+  },
+  {
+   "name": "Kistareddypet",
+   "aliases": []
+  },
+  {
+   "name": "IDA Bollaram",
+   "aliases": []
+  },
+  {
+   "name": "Medical Devices Park",
+   "aliases": []
+  },
+  {
+   "name": "Afzal Gunj",
+   "aliases": []
+  },
+  {
+   "name": "Aliabad",
+   "aliases": []
+  },
+  {
+   "name": "Alijah Kotla",
+   "aliases": []
+  },
+  {
+   "name": "Asif Nagar",
+   "aliases": []
+  },
+  {
+   "name": "Azampura",
+   "aliases": []
+  },
+  {
+   "name": "Barkas",
+   "aliases": []
+  },
+  {
+   "name": "Bazarghat",
+   "aliases": []
+  },
+  {
+   "name": "Begum Bazaar",
+   "aliases": []
+  },
+  {
+   "name": "Chaderghat",
+   "aliases": []
+  },
+  {
+   "name": "Chanchalguda",
+   "aliases": []
+  },
+  {
+   "name": "Chandrayan Gutta",
+   "aliases": []
+  },
+  {
+   "name": "Chatta Bazaar",
+   "aliases": []
+  },
+  {
+   "name": "Dabirpura",
+   "aliases": []
+  },
+  {
+   "name": "Dar-ul-Shifa",
+   "aliases": []
+  },
+  {
+   "name": "Dhoolpet",
+   "aliases": []
+  },
+  {
+   "name": "Edi Bazar",
+   "aliases": []
+  },
+  {
+   "name": "Falaknuma",
+   "aliases": []
+  },
+  {
+   "name": "Karwan",
+   "aliases": []
+  },
+  {
+   "name": "Malakpet",
+   "aliases": []
+  },
+  {
+   "name": "Moghalpura",
+   "aliases": []
+  },
+  {
+   "name": "Jahanuma",
+   "aliases": []
+  },
+  {
+   "name": "Laad Bazaar",
+   "aliases": []
+  },
+  {
+   "name": "Lal Darwaza",
+   "aliases": []
+  },
+  {
+   "name": "Langar Houz",
+   "aliases": []
+  },
+  {
+   "name": "Madina",
+   "aliases": []
+  },
+  {
+   "name": "Maharajgunj",
+   "aliases": []
+  },
+  {
+   "name": "Mehboob ki Mehendi",
+   "aliases": []
+  },
+  {
+   "name": "Mir Alam Tank",
+   "aliases": []
+  },
+  {
+   "name": "Mozamjahi Market",
+   "aliases": [
+    "Moazzam Jahi Market"
+   ]
+  },
+  {
+   "name": "Nawab Saheb Kunta",
+   "aliases": []
+  },
+  {
+   "name": "Nayapul",
+   "aliases": []
+  },
+  {
+   "name": "Noorkhan Bazar",
+   "aliases": []
+  },
+  {
+   "name": "Pisal Banda",
+   "aliases": []
+  },
+  {
+   "name": "Purana pul",
+   "aliases": []
+  },
+  {
+   "name": "Putlibowli",
+   "aliases": []
+  },
+  {
+   "name": "Rein Bazar",
+   "aliases": []
+  },
+  {
+   "name": "Santoshnagar",
+   "aliases": []
+  },
+  {
+   "name": "Shahran Market",
+   "aliases": []
+  },
+  {
+   "name": "Shah Ali Banda",
+   "aliases": [
+    "Shah-Ali-Banda",
+    "Shalibanda"
+   ]
+  },
+  {
+   "name": "Sultan Bazar",
+   "aliases": []
+  },
+  {
+   "name": "Udden Gadda",
+   "aliases": []
+  },
+  {
+   "name": "Uppuguda",
+   "aliases": []
+  },
+  {
+   "name": "Yakutpura",
+   "aliases": []
+  },
+  {
+   "name": "Moin Bagh",
+   "aliases": []
+  },
+  {
+   "name": "Fateh Nagar",
+   "aliases": []
+  },
+  {
+   "name": "Ferozguda",
+   "aliases": []
+  },
+  {
+   "name": "Old Bowenpally",
+   "aliases": []
+  },
+  {
+   "name": "Hasmathpet",
+   "aliases": []
+  },
+  {
+   "name": "Suchitra Center",
+   "aliases": []
+  },
+  {
+   "name": "Quthbullapur",
+   "aliases": [
+    "Qutbullapur"
+   ]
+  },
+  {
+   "name": "Jeedimetla",
+   "aliases": []
+  },
+  {
+   "name": "Jagadgirigutta",
+   "aliases": []
+  },
+  {
+   "name": "Suraram",
+   "aliases": []
+  },
+  {
+   "name": "Pet Basheerabad",
+   "aliases": []
+  },
+  {
+   "name": "Kompally",
+   "aliases": []
+  },
+  {
+   "name": "Maisammaguda",
+   "aliases": []
+  },
+  {
+   "name": "Kandlakoya",
+   "aliases": []
+  },
+  {
+   "name": "Lothkunta",
+   "aliases": []
+  },
+  {
+   "name": "Old Alwal",
+   "aliases": []
+  },
+  {
+   "name": "Macha Bollaram",
+   "aliases": []
+  },
+  {
+   "name": "Venkatapuram",
+   "aliases": []
+  },
+  {
+   "name": "Shamirpet",
+   "aliases": []
+  },
+  {
+   "name": "Anandbagh",
+   "aliases": []
+  },
+  {
+   "name": "Ammuguda",
+   "aliases": []
+  },
+  {
+   "name": "Gautham Nagar",
+   "aliases": []
+  },
+  {
+   "name": "Kakatiya Nagar",
+   "aliases": []
+  },
+  {
+   "name": "Vinayak Nagar",
+   "aliases": []
+  },
+  {
+   "name": "Moula-Ali",
+   "aliases": [
+    "Moula Ali"
+   ]
+  },
+  {
+   "name": "Neredmet",
+   "aliases": []
+  },
+  {
+   "name": "Old Neredmet",
+   "aliases": []
+  },
+  {
+   "name": "Safilguda",
+   "aliases": []
+  },
+  {
+   "name": "Sainikpuri",
+   "aliases": []
+  },
+  {
+   "name": "Yapral",
+   "aliases": []
+  },
+  {
+   "name": "A. S. Rao Nagar",
+   "aliases": [
+    "AS Rao Nagar",
+    "A S Rao Nagar"
+   ]
+  },
+  {
+   "name": "ECIL X Roads",
+   "aliases": [
+    "ECIL",
+    "ECIL Cross Roads"
+   ]
+  },
+  {
+   "name": "Kamala Nagar",
+   "aliases": []
+  },
+  {
+   "name": "Kushaiguda",
+   "aliases": []
+  },
+  {
+   "name": "Cherlapally",
+   "aliases": []
+  },
+  {
+   "name": "Nagaram",
+   "aliases": []
+  },
+  {
+   "name": "Dammaiguda",
+   "aliases": []
+  },
+  {
+   "name": "Jawaharnagar",
+   "aliases": []
+  },
+  {
+   "name": "Rampally",
+   "aliases": []
+  },
+  {
+   "name": "Cheriyal",
+   "aliases": []
+  },
+  {
+   "name": "Habsiguda",
+   "aliases": []
+  },
+  {
+   "name": "Ramanthapur",
+   "aliases": []
+  },
+  {
+   "name": "Boduppal",
+   "aliases": []
+  },
+  {
+   "name": "Nagole",
+   "aliases": []
+  },
+  {
+   "name": "Nacharam",
+   "aliases": []
+  },
+  {
+   "name": "Mallapur",
+   "aliases": []
+  },
+  {
+   "name": "Peerzadiguda",
+   "aliases": []
+  },
+  {
+   "name": "Chengicherla",
+   "aliases": []
+  },
+  {
+   "name": "Pocharam",
+   "aliases": []
+  },
+  {
+   "name": "Narapally",
+   "aliases": []
+  },
+  {
+   "name": "Medipally",
+   "aliases": []
+  },
+  {
+   "name": "Kothapet",
+   "aliases": []
+  },
+  {
+   "name": "Gaddiannaram",
+   "aliases": []
+  },
+  {
+   "name": "Moosarambagh",
+   "aliases": []
+  },
+  {
+   "name": "L. B. Nagar",
+   "aliases": [
+    "LB Nagar"
+   ]
+  },
+  {
+   "name": "Bairamalguda",
+   "aliases": []
+  },
+  {
+   "name": "Chintalakunta",
+   "aliases": []
+  },
+  {
+   "name": "Vanasthalipuram",
+   "aliases": []
+  },
+  {
+   "name": "Hastinapuram",
+   "aliases": []
+  },
+  {
+   "name": "Badangpet",
+   "aliases": []
+  },
+  {
+   "name": "Balapur",
+   "aliases": []
+  },
+  {
+   "name": "Champapet",
+   "aliases": []
+  },
+  {
+   "name": "Jillelguda",
+   "aliases": []
+  },
+  {
+   "name": "Karmanghat",
+   "aliases": []
+  },
+  {
+   "name": "Lingojiguda",
+   "aliases": []
+  },
+  {
+   "name": "Meerpet",
+   "aliases": []
+  },
+  {
+   "name": "Sanghi Nagar",
+   "aliases": []
+  },
+  {
+   "name": "Osman nager",
+   "aliases": [
+    "Osman Nagar"
+   ]
+  },
+  {
+   "name": "Ibrahim patnam",
+   "aliases": [
+    "Ibrahimpatnam"
+   ]
+  },
+  {
+   "name": "Toli chowki",
+   "aliases": [
+    "Tolichowki"
+   ]
+  },
+  {
+   "name": "Gudimalkapur",
+   "aliases": []
+  },
+  {
+   "name": "Laxminagar Colony",
+   "aliases": []
+  },
+  {
+   "name": "Mallepally",
+   "aliases": []
+  },
+  {
+   "name": "Padmanabha Nagar Colony",
+   "aliases": []
+  },
+  {
+   "name": "Red Hills",
+   "aliases": []
+  },
+  {
+   "name": "Shaikpet",
+   "aliases": []
+  },
+  {
+   "name": "Attapur",
+   "aliases": []
+  },
+  {
+   "name": "Bandlaguda",
+   "aliases": []
+  },
+  {
+   "name": "Gandipet",
+   "aliases": []
+  },
+  {
+   "name": "Kismatpur",
+   "aliases": []
+  },
+  {
+   "name": "Puppalguda",
+   "aliases": []
+  },
+  {
+   "name": "Kotapet",
+   "aliases": []
+  },
+  {
+   "name": "Chevella",
+   "aliases": []
+  },
+  {
+   "name": "Moinabad",
+   "aliases": []
+  },
+  {
+   "name": "Umdanagar",
+   "aliases": []
+  },
+  {
+   "name": "Shadnagar",
+   "aliases": []
+  },
+  {
+   "name": "Bagh Lingampally",
+   "aliases": []
+  },
+  {
+   "name": "Basheerbagh",
+   "aliases": []
+  },
+  {
+   "name": "Bolarum",
+   "aliases": []
+  },
+  {
+   "name": "Goshamahal",
+   "aliases": []
+  },
+  {
+   "name": "Gulzar Houz",
+   "aliases": []
+  },
+  {
+   "name": "Izzat Nagar",
+   "aliases": []
+  },
+  {
+   "name": "Krishna Nagar",
+   "aliases": []
+  },
+  {
+   "name": "Lab quarters",
+   "aliases": []
+  },
+  {
+   "name": "Lakdi ka pul",
+   "aliases": [
+    "Lakdikapool",
+    "Lakdikapul"
+   ]
+  },
+  {
+   "name": "Lalapet",
+   "aliases": []
+  },
+  {
+   "name": "Lallaguda",
+   "aliases": []
+  },
+  {
+   "name": "Mahatma Gandhi Road",
+   "aliases": []
+  },
+  {
+   "name": "Moazzam Jahi Market",
+   "aliases": []
+  },
+  {
+   "name": "Ranigunj",
+   "aliases": []
+  },
+  {
+   "name": "Rastrapathi Road",
+   "aliases": []
+  },
+  {
+   "name": "Saidabad",
+   "aliases": []
+  },
+  {
+   "name": "S. R. Nagar",
+   "aliases": [
+    "SR Nagar"
+   ]
+  },
+  {
+   "name": "Shah-Ali-Banda",
+   "aliases": []
+  },
+  {
+   "name": "Tolichowki",
+   "aliases": []
+  },
+  {
+   "name": "Tirumalagiri",
+   "aliases": []
+  },
+  {
+   "name": "Moula Ali",
+   "aliases": []
+  },
+  {
+   "name": "Madhura Nagar",
+   "aliases": []
+  },
+  {
+   "name": "Rasoolpura",
+   "aliases": []
+  },
+  {
+   "name": "Nehru Nagar",
+   "aliases": []
+  },
+  {
+   "name": "Durgabai Deshmukh Colony",
+   "aliases": []
+  },
+  {
+   "name": "Central Excise Colony",
+   "aliases": []
+  },
+  {
+   "name": "Paradise Circle",
+   "aliases": []
+  },
+  {
+   "name": "Addagutta",
+   "aliases": []
+  },
+  {
+   "name": "Tukaramgate",
+   "aliases": []
+  },
+  {
+   "name": "Kalasiguda",
+   "aliases": []
+  },
+  {
+   "name": "Gowlidoddi",
+   "aliases": []
+  },
+  {
+   "name": "KPHB Colony",
+   "aliases": [
+    "KPHB"
+   ]
+  },
+  {
+   "name": "Riyasat Nagar",
+   "aliases": []
+  },
+  {
+   "name": "Chaitanyapuri",
+   "aliases": []
+  },
+  {
+   "name": "Kindi Basti",
+   "aliases": [
+    "Kindi Basthi",
+    "Kindibasti"
+   ]
+  }
+ ]
+}

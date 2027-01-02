@@ -74,12 +74,26 @@ class TestSampleNotices(unittest.TestCase):
 
     def test_new_area_becomes_a_place(self):
         # "Kindi Basti" is in no earlier notice, so it isn't in the saved area list.
-        self.assertFalse(any(p["name"] == "Kindi Basti" for p in load_gazetteer()))
-        gaz = places()
+        base = load_gazetteer(extra=False)
+        self.assertFalse(any(p["name"] == "Kindi Basti" for p in base))
+        gaz = extend_gazetteer(base, [a for n in notices() for a in n.areas])
         kb = next(p for p in gaz if p["name"] == "Kindi Basti")
         jan20 = next(e for e in build_events(notices(), gaz) if e.start == ist("2027-01-20T10:00"))
         self.assertIn(kb["id"], jan20.area_ids)
-        self.assertEqual(len(gaz), len(places()))  # the saved list isn't changed
+        self.assertEqual(len(base), len(load_gazetteer(extra=False)))  # the saved list isn't changed
+
+    def test_added_localities_are_known(self):
+        from wateralerts.areas import notice_area_ids
+        gaz = load_gazetteer()
+        for name in ["Neredmet", "AS Rao Nagar", "ECIL", "Kushaiguda", "Kapra", "Kindi Basthi"]:
+            self.assertTrue(notice_area_ids([name], gaz), name)
+
+    def test_added_localities_match_only_whole_names(self):
+        from wateralerts.areas import notice_area_ids
+        gaz = load_gazetteer()
+        koti = next(p["id"] for p in gaz if p["name"] == "Koti")
+        self.assertNotIn(koti, notice_area_ids(["Alauddin Koti"], gaz))
+        self.assertIn(koti, notice_area_ids(["Koti"], gaz))
 
     def test_not_a_cut(self):
         self.assertEqual(by_slug("water-bills").kind, "other")
@@ -181,6 +195,11 @@ class TestSamplePage(unittest.TestCase):
         r = self.page("2027-01-19T10:00:00+05:30", "2027-01-19T10:30:00+05:30", "", "Kindi Basthi")
         self.assertEqual(r["chosen"], "kindi-basti")
         self.assertIn("No water tomorrow in Kindi Basti", r["mine"])
+
+    def test_ecil_side_areas_can_be_picked(self):
+        for q, want in [("Neredmet", "neredmet"), ("AS Rao Nagar", "a-s-rao-nagar"), ("ECIL", "ecil-x-roads")]:
+            r = self.page("2027-01-11T09:00:00+05:30", "2027-01-11T09:30:00+05:30", "", q)
+            self.assertEqual(r["chosen"], want, q)
 
     def test_day_only_says_times_not_given(self):
         r = self.page("2027-01-13T09:00:00+05:30", "2027-01-13T09:30:00+05:30")

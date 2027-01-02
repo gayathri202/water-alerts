@@ -51,6 +51,10 @@ python -m unittest discover -s tests -t .
   the areas it is usually listed with, since colony names repeat across the city.
   A colony that no earlier notice named is added to the list as soon as a notice
   names it, so it can be searched straight away.
+  The list also holds Hyderabad and Secunderabad localities that no notice has
+  named yet (`data/places_extra.json`, from Wikipedia's list of neighbourhoods
+  in Hyderabad and areas residents asked for). These match a notice only when
+  it names them in full, so "Koti" doesn't match "Alauddin Koti".
 - **Past cuts:** the page only knows the announced schedule, so a past cut reads
   "Scheduled window ended; restoration not confirmed."
 - **Map:** positions come from OpenStreetMap and cover only part of the areas.

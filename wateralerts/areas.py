@@ -101,13 +101,42 @@ def item_matches(item: str, alias_keys: set[str]) -> bool:
 
 # --- Gazetteer ------------------------------------------------------------
 
-@lru_cache(maxsize=1)
-def load_gazetteer(path: str = str(GAZETTEER_PATH)) -> list[dict]:
-    """[{"id": "gachibowli", "name": "Gachibowli", "aliases": [...]}, ...]"""
+EXTRA_PATH = Path(__file__).resolve().parent.parent / "data" / "places_extra.json"
+
+
+@lru_cache(maxsize=2)
+def load_gazetteer(path: str = str(GAZETTEER_PATH), extra: bool = True) -> list[dict]:
+    """[{"id": "gachibowli", "name": "Gachibowli", "aliases": [...]}, ...]
+
+    With ``extra``, localities from data/places_extra.json that the notices
+    haven't named yet are added too, so people can search for them."""
     p = Path(path)
     if not p.exists():
         return []
-    return json.loads(p.read_text(encoding="utf-8"))
+    gaz = json.loads(p.read_text(encoding="utf-8"))
+    if extra and EXTRA_PATH.exists():
+        gaz = add_places(gaz, json.loads(EXTRA_PATH.read_text(encoding="utf-8")).get("places", []))
+    return gaz
+
+
+def add_places(gazetteer: list[dict], places: list[dict]) -> list[dict]:
+    """Add places (name and aliases) that aren't already in the list under any spelling."""
+    out = list(gazetteer)
+    known = set().union(*(alias_keys(e) for e in out)) if out else set()
+    taken = {e["id"] for e in out}
+    for pl in places:
+        names = [pl["name"], *pl.get("aliases", [])]
+        keys = {fold(x) for x in names}
+        if keys & known or notice_area_ids([pl["name"]], out):
+            continue
+        base = re.sub(r"[^a-z0-9]+", "-", pl["name"].lower()).strip("-") or "place"
+        pid, i = base, 2
+        while pid in taken:
+            pid, i = f"{base}-{i}", i + 1
+        taken.add(pid)
+        known |= keys
+        out.append({"id": pid, "name": pl["name"], "aliases": list(pl.get("aliases", [])), "seen": 0, "extra": True})
+    return out
 
 
 NOT_A_PLACE = re.compile(
@@ -175,9 +204,16 @@ def notice_area_ids(areas: list[str], gazetteer: list[dict] | None = None) -> li
     gazetteer = load_gazetteer() if gazetteer is None else gazetteer
     spans = set().union(*(_spans(a) for a in areas)) if areas else set()
     firsts = {sp[:1] for sp in spans}
+    # Localities added ahead of any notice match only a whole item, so "Koti"
+    # doesn't match "Alauddin Koti" and "Secunderabad" doesn't match the Cantonment.
+    whole = {fold(re.sub(r"\([^)]*\)", " ", a)) for a in areas}
     ids = []
     for e in gazetteer:
         keys = alias_keys(e)
+        if e.get("extra"):
+            if keys & whole:
+                ids.append(e["id"])
+            continue
         if not any(k[:1] in firsts for k in keys):
             continue
         if _spans_match(spans, keys):
